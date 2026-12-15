@@ -1,0 +1,181 @@
+breakdown_id,machine_id,incident_date,severity,downtime_hours,root_cause,part_id,resolved,estimated_loss_inr
+BD001,M013,2026-06-25,High,7.7,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P021,1,2790104
+BD002,M013,2024-03-09,High,6.9,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P119,1,2257307
+BD003,M023,2024-08-20,Medium,6.4,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P158,1,1129566
+BD004,M021,2026-02-20,High,10.1,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P159,1,1278253
+BD005,M028,2024-07-06,High,2.8,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P194,1,898730
+BD006,M038,2024-04-09,Medium,7.2,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P122,1,1772750
+BD007,M039,2025-02-20,Medium,8.7,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P121,1,2590293
+BD008,M050,2025-04-23,Low,6.7,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P008,1,1545087
+BD009,M048,2024-09-04,Critical,12.3,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P137,1,1930783
+BD010,M004,2025-07-26,Low,7.7,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P131,1,2380371
+BD011,M011,2024-01-31,Critical,7.0,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P139,1,2017835
+BD012,M019,2026-04-26,Critical,11.7,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P099,1,2167163
+BD013,M018,2024-06-26,High,9.0,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P062,1,2947319
+BD014,M023,2026-06-18,Medium,2.9,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P139,1,483829
+BD015,M032,2025-03-12,Low,1.6,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P026,1,404727
+BD016,M036,2025-12-28,Critical,1.8,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P055,1,666089
+BD017,M037,2024-01-15,High,7.6,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P124,1,2172222
+BD018,M045,2026-07-20,Medium,8.2,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P163,1,1054913
+BD019,M001,2026-07-18,Critical,11.4,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P121,1,4327024
+BD020,M004,2024-08-20,Medium,8.9,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P115,1,2731164
+BD021,M007,2026-01-17,Low,11.5,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P071,1,3208658
+BD022,M018,2024-09-04,High,6.0,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P019,1,964222
+BD023,M022,2026-05-05,Medium,3.9,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P162,1,1174141
+BD024,M021,2025-11-09,High,5.1,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P137,1,1648582
+BD025,M035,2025-02-09,High,5.6,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P066,1,1122791
+BD026,M035,2025-06-21,High,10.8,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P125,1,2828923
+BD027,M045,2024-12-08,Critical,6.0,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P163,1,741596
+BD028,M050,2024-12-18,High,11.2,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P137,1,1927839
+BD029,M049,2025-08-25,Medium,4.9,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P122,1,1010157
+BD030,M005,2025-06-10,Low,5.5,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P086,1,1006846
+BD031,M009,2024-03-06,Critical,11.6,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P076,1,3758069
+BD032,M020,2025-06-27,High,8.9,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P188,1,2282708
+BD033,M022,2025-03-18,High,1.5,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P052,1,393355
+BD034,M022,2024-02-17,Medium,2.6,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P045,1,976078
+BD035,M027,2024-06-29,Medium,4.1,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P170,1,1065161
+BD036,M032,2024-09-29,Medium,12.2,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P060,1,3522838
+BD037,M044,2024-05-17,High,10.4,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P127,1,3743739
+BD038,M043,2025-08-01,Critical,9.2,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P093,1,2816872
+BD039,M049,2024-09-10,Medium,2.6,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P014,1,779901
+BD040,M001,2025-05-18,Critical,3.2,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P121,1,927516
+BD041,M010,2026-01-02,Medium,10.5,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P190,1,2494210
+BD042,M014,2025-07-19,Low,9.3,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P045,1,3193859
+BD043,M025,2026-04-15,Medium,3.1,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P055,1,800762
+BD044,M022,2025-12-21,High,5.4,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P045,1,1274439
+BD045,M027,2025-10-01,High,7.7,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P171,1,1088215
+BD046,M034,2026-06-06,High,6.9,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P024,1,1317847
+BD047,M041,2024-02-02,Medium,7.8,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P176,1,2839870
+BD048,M048,2025-12-13,Medium,8.6,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P059,1,3013089
+BD049,M003,2026-10-28,High,6.4,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P124,1,2384170
+BD050,M005,2025-11-30,Medium,4.9,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P132,1,1382445
+BD051,M006,2026-11-09,Critical,3.7,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P094,1,525058
+BD052,M017,2025-09-27,High,3.6,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P103,1,595024
+BD053,M016,2025-08-29,Medium,3.7,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P107,1,1137647
+BD054,M023,2025-07-30,Medium,6.4,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P156,1,1522004
+BD055,M028,2026-04-01,Critical,3.1,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P173,1,933898
+BD056,M035,2026-08-23,Low,3.0,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P181,1,654156
+BD057,M038,2025-10-12,Medium,11.0,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P054,1,1423320
+BD058,M047,2024-06-16,High,5.2,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P002,1,1754852
+BD059,M048,2024-11-09,High,2.4,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P137,1,464484
+BD060,M002,2026-12-15,Medium,10.8,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P114,1,3052626
+BD061,M011,2025-02-26,Medium,7.3,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P139,1,1240078
+BD062,M012,2024-10-03,Low,5.1,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P112,1,1667728
+BD063,M021,2025-05-23,High,10.4,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P137,1,2839640
+BD064,M028,2026-08-31,Medium,6.7,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P005,1,2506602
+BD065,M030,2026-05-20,High,6.1,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P198,1,2088289
+BD066,M035,2026-02-17,Medium,10.6,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P133,1,1604832
+BD067,M044,2025-05-25,Low,10.9,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P155,1,2335095
+BD068,M049,2026-11-13,Medium,5.6,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P115,1,1821164
+BD069,M005,2025-01-18,Low,6.3,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P132,1,1581081
+BD070,M003,2026-06-12,Medium,12.2,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P174,1,3253450
+BD071,M013,2026-10-16,High,2.8,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P119,1,816722
+BD072,M012,2026-08-09,Medium,10.5,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P021,1,3641402
+BD073,M024,2024-03-13,Medium,4.8,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P152,1,1353293
+BD074,M025,2025-11-10,High,5.9,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P046,1,776495
+BD075,M026,2024-12-15,Medium,3.7,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P169,1,1121840
+BD076,M034,2025-09-29,Low,10.4,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P146,1,1446788
+BD077,M040,2025-12-06,Critical,2.7,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P048,1,395482
+BD078,M042,2024-08-09,Medium,8.8,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P153,1,1534193
+BD079,M049,2025-07-19,Medium,4.8,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P011,1,659556
+BD080,M008,2026-07-30,Medium,6.8,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P109,1,1981807
+BD081,M007,2026-11-18,Medium,1.8,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P105,1,227575
+BD082,M012,2026-05-01,Low,2.5,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P137,1,483188
+BD083,M022,2024-01-09,Medium,9.6,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P061,1,3002932
+BD084,M025,2025-01-10,Low,6.1,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P156,1,1225252
+BD085,M032,2025-05-14,High,8.6,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P024,1,2504786
+BD086,M035,2026-02-01,Low,8.0,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P133,1,2116521
+BD087,M039,2025-11-19,High,11.5,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P169,1,1408352
+BD088,M047,2025-08-10,Medium,6.3,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P057,1,2222536
+BD089,M047,2026-03-05,Critical,11.9,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P057,1,3318334
+BD090,M001,2024-04-07,High,10.3,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P092,1,1318045
+BD091,M014,2026-03-11,Medium,4.7,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P093,1,1123552
+BD092,M020,2025-07-22,High,12.9,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P030,1,4635722
+BD093,M022,2026-07-16,High,12.3,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P059,1,1808562
+BD094,M030,2025-11-24,Medium,9.0,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P199,1,2118127
+BD095,M031,2025-04-11,High,2.2,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P146,1,340926
+BD096,M039,2026-02-18,Low,3.0,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P053,1,652790
+BD097,M040,2026-07-19,High,10.6,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P111,1,2984276
+BD098,M047,2024-09-29,High,1.9,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P046,1,309830
+BD099,M004,2026-08-31,Critical,12.8,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P131,1,2898460
+BD100,M002,2026-03-08,Critical,1.7,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P168,1,467053
+BD101,M012,2025-03-05,Medium,6.0,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P043,1,1003623
+BD102,M015,2026-10-23,High,12.1,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P022,1,2314465
+BD103,M017,2026-05-02,Medium,4.7,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P104,1,1349348
+BD104,M027,2026-10-20,High,12.8,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P005,1,4612387
+BD105,M034,2025-10-04,Medium,1.5,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P022,1,493465
+BD106,M031,2024-10-23,High,9.7,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P139,1,2197073
+BD107,M044,2026-02-02,Medium,4.7,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P178,1,1454294
+BD108,M044,2024-08-15,High,11.2,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P168,1,2036469
+BD109,M002,2025-08-01,High,6.3,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P086,1,2024972
+BD110,M010,2024-04-30,Medium,5.0,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P102,1,684902
+BD111,M008,2025-07-22,Critical,8.1,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P080,1,1196640
+BD112,M012,2026-06-20,High,5.2,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P146,1,1414449
+BD113,M024,2024-07-07,Critical,8.1,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P140,1,2421120
+BD114,M022,2026-04-04,Critical,5.9,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P045,1,2110582
+BD115,M027,2025-10-24,Low,2.8,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P171,1,668482
+BD116,M035,2024-08-11,Medium,11.3,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P148,1,3364578
+BD117,M041,2024-09-26,High,4.0,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P096,1,843203
+BD118,M045,2024-03-02,Medium,5.1,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P162,1,1748361
+BD119,M048,2026-02-23,Medium,12.6,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P137,1,1696948
+BD120,M008,2026-07-18,Low,11.3,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P196,1,2165215
+BD121,M014,2026-08-11,Low,5.7,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P050,1,1418526
+BD122,M014,2024-10-01,Critical,9.0,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P122,1,3245498
+BD123,M017,2026-05-29,High,11.4,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P107,1,1482286
+BD124,M025,2024-01-24,Critical,9.9,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P156,1,3502409
+BD125,M035,2025-07-23,Medium,3.6,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P027,1,1123697
+BD126,M036,2026-02-27,High,9.4,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P055,1,2359275
+BD127,M036,2024-10-25,Critical,9.4,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P047,1,3297465
+BD128,M046,2024-12-18,High,3.9,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P056,1,627459
+BD129,M005,2026-03-06,High,9.8,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P088,1,3055139
+BD130,M003,2024-02-06,Medium,9.4,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P174,1,1440633
+BD131,M010,2025-11-09,High,10.3,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P081,1,1523140
+BD132,M014,2024-11-21,High,12.3,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P016,1,2955869
+BD133,M024,2025-05-14,Critical,2.9,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P062,1,626945
+BD134,M030,2024-11-24,High,13.0,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P167,1,4851274
+BD135,M027,2025-12-20,Medium,3.6,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P087,1,640351
+BD136,M036,2024-12-04,High,3.2,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P149,1,956395
+BD137,M043,2025-03-04,Medium,10.0,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P133,1,1972453
+BD138,M047,2025-06-01,Medium,4.4,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P121,1,1311990
+BD139,M048,2025-04-26,High,12.8,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P137,1,3624499
+BD140,M004,2025-01-14,High,9.9,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P115,1,2820982
+BD141,M009,2024-02-01,Medium,2.7,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P098,1,760490
+BD142,M015,2025-12-30,High,1.9,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P114,1,308125
+BD143,M018,2026-05-24,Medium,1.8,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P062,1,669938
+BD144,M026,2026-10-18,Medium,13.0,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P006,1,3919878
+BD145,M029,2026-02-27,Low,11.2,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P110,1,4077152
+BD146,M038,2025-11-14,Medium,4.4,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P122,1,593170
+BD147,M043,2026-01-29,Critical,3.5,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P168,1,1055279
+BD148,M041,2026-11-23,Critical,9.1,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P130,1,3430655
+BD149,M005,2026-12-04,High,11.7,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P175,1,4426861
+BD150,M009,2026-12-05,Medium,11.5,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P154,1,4336873
+BD151,M006,2026-06-23,Medium,10.4,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P098,1,2485397
+BD152,M013,2026-03-10,High,7.1,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P021,1,2295111
+BD153,M017,2024-07-16,Medium,12.5,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P034,1,1738115
+BD154,M022,2024-06-22,Low,10.5,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P132,1,2435235
+BD155,M030,2026-03-05,Medium,1.5,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P006,1,241559
+BD156,M038,2024-03-18,Medium,2.7,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P049,1,824626
+BD157,M043,2025-08-01,Medium,7.8,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P093,1,2782792
+BD158,M047,2024-02-04,High,6.7,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P052,1,991519
+BD159,M002,2026-01-31,High,9.2,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P009,1,2819178
+BD160,M009,2026-04-15,Critical,9.2,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P076,1,2253234
+BD161,M007,2026-07-25,Critical,9.4,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P199,1,2672170
+BD162,M013,2024-05-06,High,6.7,Hydraulic Leakage: Elastomer seal extrusion at 280-bar peak stroke,P052,1,2425691
+BD163,M020,2026-03-01,Medium,3.3,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P070,1,1156072
+BD164,M029,2026-10-25,High,7.7,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P164,1,1196912
+BD165,M033,2025-12-12,High,1.9,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P025,1,604748
+BD166,M032,2026-05-10,High,6.7,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P186,1,1486346
+BD167,M036,2025-08-07,High,2.4,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P055,1,579238
+BD168,M049,2024-03-06,Medium,10.4,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P122,1,1667034
+BD169,M050,2026-11-04,Medium,10.7,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P114,1,1507144
+BD170,M002,2026-03-19,Medium,4.5,Sensor Failure: Coolant ingress and cable flex fatigue at connector,P114,1,1580361
+BD171,M008,2026-11-30,Critical,5.2,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P080,1,723793
+BD172,M014,2025-11-24,High,5.1,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P122,1,1282341
+BD173,M016,2025-09-14,Medium,3.8,Gearbox Failure: Pitting on helical tooth flanks after extended duty cycle,P039,1,680665
+BD174,M026,2024-12-29,Low,6.6,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P174,1,2486644
+BD175,M035,2025-11-11,Medium,12.1,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P148,1,2423224
+BD176,M036,2025-07-03,Medium,7.1,Motor Failure: Phase insulation fatigue and inverter voltage ripple,P145,1,2523000
+BD177,M039,2024-02-12,Medium,5.9,Overheating: Blocked heat exchanger fins and elevated ambient shift load,P134,1,1064141
+BD178,M047,2025-10-17,Medium,4.6,Belt Damage: Misaligned pulley sheave causing sidewall fraying,P046,1,713550
+BD179,M050,2026-05-02,Critical,5.2,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P054,1,687761
+BD180,M004,2024-02-12,High,9.7,Bearing Failure: Lubrication starvation and micro-spalling under cyclic load,P091,1,3441797

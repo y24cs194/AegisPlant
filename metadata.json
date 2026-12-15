@@ -1,0 +1,8 @@
+{
+  "name": "AegisPlant — AI Spare Parts Demand & Maintenance Planner",
+  "description": "AI-powered manufacturing spare parts demand forecasting, maintenance prioritization, inventory cost optimization, and production downtime prevention platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

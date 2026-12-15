@@ -1,0 +1,51 @@
+machine_id,machine_name,machine_type,production_line,manufacturer,installation_date,production_criticality,operating_hours,location,machine_status,rated_capacity,last_maintenance_date
+M001,5-Axis Engine Block CNC #1,CNC Machines,Powertrain Machining,FANUC,2021-02-27,High,9385,Powertrain Machining · Bay C-01,Active,420 parts/shift,2026-08-18
+M002,Cylinder Head Machining Center #2,CNC Machines,Powertrain Machining,Mazak,2020-03-01,High,12602,Powertrain Machining · Bay C-02,Active,420 parts/shift,2026-08-16
+M003,Crankshaft Turning CNC #3,CNC Machines,Powertrain Machining,DMG MORI,2024-04-18,High,8301,Powertrain Machining · Bay C-03,Active,420 parts/shift,2026-11-13
+M004,Transmission Case CNC #4,CNC Machines,Powertrain Machining,Makino,2019-10-02,Low,7596,Powertrain Machining · Bay C-04,Active,420 parts/shift,2026-10-28
+M005,Camshaft Milling Center #5,CNC Machines,Powertrain Machining,FANUC,2018-03-16,Medium,3470,Powertrain Machining · Bay C-05,Active,420 parts/shift,2026-10-30
+M006,BIW 6-Axis Spot-Weld Robot #1,Robotic Welding Arms,Body-in-White (BIW) Welding,KUKA,2023-05-07,High,9294,Body-in-White (BIW) Welding · Bay B-01,Under Maintenance,380 welds/hr,2026-08-08
+M007,Underbody MIG Welding Cell #2,Robotic Welding Arms,Body-in-White (BIW) Welding,ABB Robotics,2023-02-03,Medium,10380,Body-in-White (BIW) Welding · Bay B-02,Active,380 welds/hr,2026-09-10
+M008,Roof Laser Seam Robot #3,Robotic Welding Arms,Body-in-White (BIW) Welding,FANUC Robotics,2021-10-12,Medium,7739,Body-in-White (BIW) Welding · Bay B-03,Active,380 welds/hr,2026-11-11
+M009,Door Frame Weld Arm #4,Robotic Welding Arms,Body-in-White (BIW) Welding,Kawasaki,2022-03-11,High,5422,Body-in-White (BIW) Welding · Bay B-04,Active,380 welds/hr,2026-11-22
+M010,Subframe Arc Weld Robot #5,Robotic Welding Arms,Body-in-White (BIW) Welding,KUKA,2023-01-24,Low,2344,Body-in-White (BIW) Welding · Bay B-05,Inactive,380 welds/hr,2026-11-11
+M011,2000T Tandem Stamping Press #1,Hydraulic Presses,Press Shop,Schuler,2023-08-07,High,9971,Press Shop · Bay A-01,Under Maintenance,"2,000 Ton / 18 spm",2026-09-02
+M012,1500T Body Panel Press #2,Hydraulic Presses,Press Shop,Komatsu,2022-05-05,High,8795,Press Shop · Bay A-02,Active,"2,000 Ton / 18 spm",2026-09-18
+M013,1200T Fender Blanking Press #3,Hydraulic Presses,Press Shop,AIDA,2018-10-14,Medium,6738,Press Shop · Bay A-03,Active,"2,000 Ton / 18 spm",2026-10-15
+M014,800T Progressive Door Press #4,Hydraulic Presses,Press Shop,ISGEC,2018-03-01,Medium,7651,Press Shop · Bay A-04,Active,"2,000 Ton / 18 spm",2026-10-31
+M015,1000T Chassis Rail Press #5,Hydraulic Presses,Press Shop,Schuler,2023-03-07,High,5044,Press Shop · Bay A-05,Active,"2,000 Ton / 18 spm",2026-11-07
+M016,Chassis Marriage Overhead Conveyor #1,Conveyor Systems,Final Trim & Assembly,Siemens Dematic,2020-09-01,High,9041,Final Trim & Assembly · Bay E-01,Active,65 vehicles/hr,2026-08-22
+M017,BIW Skid Transfer Line #2,Conveyor Systems,Final Trim & Assembly,Bosch Rexroth,2022-09-13,Medium,9644,Final Trim & Assembly · Bay E-02,Under Maintenance,65 vehicles/hr,2026-10-24
+M018,Trim Line Slat Conveyor #3,Conveyor Systems,Final Trim & Assembly,Daifuku,2022-07-28,Medium,3705,Final Trim & Assembly · Bay E-03,Active,65 vehicles/hr,2026-11-11
+M019,Paint Shop Dip Chain #4,Conveyor Systems,Final Trim & Assembly,Durr,2021-01-26,Low,8817,Final Trim & Assembly · Bay E-04,Active,65 vehicles/hr,2026-11-23
+M020,Final EOL Rollout Track #5,Conveyor Systems,Final Trim & Assembly,Siemens Dematic,2020-02-11,Low,2455,Final Trim & Assembly · Bay E-05,Inactive,65 vehicles/hr,2026-11-18
+M021,Basecoat Electrostatic Atomizer #1,Painting Robots,Paint & Coating Shop,Durr,2020-07-03,High,12184,Paint & Coating Shop · Bay D-01,Under Maintenance,52 bodies/hr,2026-09-16
+M022,Clearcoat Rotary Bell Robot #2,Painting Robots,Paint & Coating Shop,ABB Paint,2021-10-12,High,6685,Paint & Coating Shop · Bay D-02,Active,52 bodies/hr,2026-10-28
+M023,E-Coat Primer Spray Arm #3,Painting Robots,Paint & Coating Shop,Kawasaki Paint,2021-09-26,Medium,7341,Paint & Coating Shop · Bay D-03,Active,52 bodies/hr,2026-10-20
+M024,Underbody PVC Sealer Robot #4,Painting Robots,Paint & Coating Shop,Yaskawa,2020-04-12,High,5412,Paint & Coating Shop · Bay D-04,Active,52 bodies/hr,2026-10-16
+M025,Interior Door Cut-In Robot #5,Painting Robots,Paint & Coating Shop,Durr,2019-06-19,High,8166,Paint & Coating Shop · Bay D-05,Active,52 bodies/hr,2026-10-03
+M026,Piston-Ring Insertion Rig #1,Engine Assembly Machines,Powertrain Machining,Atlas Copco,2017-08-12,High,13617,Powertrain Machining · Bay C-01,Active,55 engines/hr,2026-08-04
+M027,Cylinder Head Multi-Spindle Torquer #2,Engine Assembly Machines,Powertrain Machining,ThyssenKrupp,2020-05-26,Medium,6745,Powertrain Machining · Bay C-02,Active,55 engines/hr,2026-09-18
+M028,Crankcase Sealant Cell #3,Engine Assembly Machines,Powertrain Machining,Bosch Rexroth,2023-01-02,Medium,6061,Powertrain Machining · Bay C-03,Active,55 engines/hr,2026-09-23
+M029,Valve Lash & Timing Station #4,Engine Assembly Machines,Powertrain Machining,Comau,2018-04-27,Low,6345,Powertrain Machining · Bay C-04,Active,55 engines/hr,2026-09-15
+M030,EV Stator & Rotor Press #5,Engine Assembly Machines,Powertrain Machining,Atlas Copco,2017-03-26,Low,3882,Powertrain Machining · Bay C-05,Inactive,55 engines/hr,2026-11-13
+M031,Main Plant Screw Compressor #1,Industrial Compressors,Plant Utilities,Atlas Copco,2017-09-11,High,13888,Plant Utilities · Utility Wing U1,Active,"1,450 CFM @ 8.5 bar",2026-09-05
+M032,BIW Air Supply Booster #2,Industrial Compressors,Plant Utilities,Ingersoll Rand,2019-08-04,High,7621,Plant Utilities · Utility Wing U2,Active,"1,450 CFM @ 8.5 bar",2026-10-01
+M033,Paint Booth Dry-Air Unit #3,Industrial Compressors,Plant Utilities,ELGi,2023-07-26,High,5911,Plant Utilities · Utility Wing U3,Active,"1,450 CFM @ 8.5 bar",2026-10-02
+M034,VSD Centrifugal Air Station #4,Industrial Compressors,Plant Utilities,Kaeser,2018-04-10,Low,6251,Plant Utilities · Utility Wing U1,Active,"1,450 CFM @ 8.5 bar",2026-11-11
+M035,Press Cushion N2 Compressor #5,Industrial Compressors,Plant Utilities,Atlas Copco,2023-10-17,High,5158,Plant Utilities · Utility Wing U2,Inactive,"1,450 CFM @ 8.5 bar",2026-10-28
+M036,Bumper Fascia Molding Press #1,Injection Molding Machines,Plastics & Molding,Engel,2018-11-29,High,10586,Plastics & Molding · Bay F-01,Active,"1,600T / 95 cycles/hr",2026-10-07
+M037,Instrument Panel Twin-Shot #2,Injection Molding Machines,Plastics & Molding,KraussMaffei,2023-05-04,Medium,9016,Plastics & Molding · Bay F-02,Under Maintenance,"1,600T / 95 cycles/hr",2026-09-15
+M038,Door Trim Injection Press #3,Injection Molding Machines,Plastics & Molding,Milacron,2022-07-19,Medium,4746,Plastics & Molding · Bay F-03,Active,"1,600T / 95 cycles/hr",2026-10-16
+M039,Headlamp Housing Molder #4,Injection Molding Machines,Plastics & Molding,Arburg,2022-03-25,High,7396,Plastics & Molding · Bay F-04,Active,"1,600T / 95 cycles/hr",2026-09-14
+M040,Under-Hood Shroud Press #5,Injection Molding Machines,Plastics & Molding,Engel,2019-02-21,Low,2515,Plastics & Molding · Bay F-05,Inactive,"1,600T / 95 cycles/hr",2026-12-03
+M041,3D Hydroform Laser Cutter #1,Laser Cutting Machines,Press Shop,TRUMPF,2017-08-20,High,10602,Press Shop · Bay A-01,Active,12 kW Fiber / 110 m/min,2026-08-20
+M042,High-Tensile Blank Trimmer #2,Laser Cutting Machines,Press Shop,Bystronic,2022-07-13,High,6679,Press Shop · Bay A-02,Active,12 kW Fiber / 110 m/min,2026-10-06
+M043,Exhaust Manifold Fiber Cell #3,Laser Cutting Machines,Press Shop,Amada,2017-03-04,Medium,8567,Press Shop · Bay A-03,Active,12 kW Fiber / 110 m/min,2026-10-17
+M044,EV Battery Tray Laser Cutter #4,Laser Cutting Machines,Press Shop,Prima Power,2022-09-25,Low,3615,Press Shop · Bay A-04,Active,12 kW Fiber / 110 m/min,2026-10-29
+M045,Roof-Bow Precision Laser #5,Laser Cutting Machines,Press Shop,TRUMPF,2019-09-13,Medium,5800,Press Shop · Bay A-05,Active,12 kW Fiber / 110 m/min,2026-11-21
+M046,Central Coolant Filtration Pump #1,Industrial Pumps,Plant Utilities,Grundfos,2023-02-20,High,13737,Plant Utilities · Utility Wing U1,Active,420 L/min @ 280 bar,2026-09-12
+M047,E-Coat Circulation Transfer Pump #2,Industrial Pumps,Plant Utilities,KSB,2023-07-03,Medium,10764,Plant Utilities · Utility Wing U2,Active,420 L/min @ 280 bar,2026-10-20
+M048,Press Hydraulic Booster Pump #3,Industrial Pumps,Plant Utilities,Bosch Rexroth,2020-06-19,High,8186,Plant Utilities · Utility Wing U3,Active,420 L/min @ 280 bar,2026-11-22
+M049,Chilled Water Glycol Pump #4,Industrial Pumps,Plant Utilities,Flowserve,2020-09-25,Medium,5598,Plant Utilities · Utility Wing U1,Active,420 L/min @ 280 bar,2026-10-19
+M050,Paint Sludge Dewatering Pump #5,Industrial Pumps,Plant Utilities,Grundfos,2021-06-27,Low,4174,Plant Utilities · Utility Wing U2,Inactive,420 L/min @ 280 bar,2026-12-01

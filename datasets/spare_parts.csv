@@ -1,0 +1,201 @@
+part_id,part_name,category,current_stock,minimum_stock,unit_cost,criticality,shelf_life,storage_conditions,alternative_available,reorder_level,unit_of_measure
+P001,Deep Groove Ball Bearing 6214-2RS (Series-A2),Ball Bearings,8,12,14447,Vital,1825,Dry Climate-Controlled Rack,No,16,Units
+P002,Angular Contact Spindle Bearing 7016C (Series-A3),Ball Bearings,4,7,5643,Vital,1825,Dry Climate-Controlled Rack,No,19,Units
+P003,Precision Ceramic Ball Bearing (Series-A4),Ball Bearings,19,10,3709,Vital,1825,Dry Climate-Controlled Rack,Yes,19,Units
+P004,Self-Aligning Ball Bearing 2210 (Series-A5),Ball Bearings,39,15,7314,Vital,1825,Dry Climate-Controlled Rack,No,26,Units
+P005,Thrust Ball Bearing 51214 (Series-A6),Ball Bearings,27,8,11529,Desirable,1825,Dry Climate-Controlled Rack,Yes,14,Units
+P006,Deep Groove Ball Bearing 6214-2RS (Series-B7),Ball Bearings,42,16,7997,Essential,1825,Dry Climate-Controlled Rack,Yes,20,Units
+P007,Angular Contact Spindle Bearing 7016C (Series-B8),Ball Bearings,37,7,7822,Essential,1825,Dry Climate-Controlled Rack,Yes,17,Units
+P008,Precision Ceramic Ball Bearing (Series-B9),Ball Bearings,19,10,5473,Essential,1825,Dry Climate-Controlled Rack,Yes,16,Units
+P009,Self-Aligning Ball Bearing 2210 (Series-B1),Ball Bearings,72,10,10063,Desirable,1825,Dry Climate-Controlled Rack,Yes,18,Units
+P010,Thrust Ball Bearing 51214 (Series-B2),Ball Bearings,54,19,6663,Vital,1825,Dry Climate-Controlled Rack,No,30,Units
+P011,Deep Groove Ball Bearing 6214-2RS (Series-C3),Ball Bearings,4,8,14252,Vital,1825,Dry Climate-Controlled Rack,No,17,Units
+P012,Angular Contact Spindle Bearing 7016C (Series-C4),Ball Bearings,6,9,9167,Essential,1825,Dry Climate-Controlled Rack,Yes,21,Units
+P013,Precision Ceramic Ball Bearing (Series-C5),Ball Bearings,18,14,7077,Essential,1825,Dry Climate-Controlled Rack,Yes,19,Units
+P014,Self-Aligning Ball Bearing 2210 (Series-C6),Ball Bearings,63,22,8497,Vital,1825,Dry Climate-Controlled Rack,No,34,Units
+P015,Spherical Press Roller Bearing 22226 (Series-A7),Roller Bearings,33,12,4749,Vital,1825,Anti-Corrosion VCI Wrap,Yes,17,Units
+P016,Tapered Roller Bearing 32218 (Series-A8),Roller Bearings,23,8,24412,Essential,1825,Anti-Corrosion VCI Wrap,Yes,13,Units
+P017,Cylindrical Roller Bearing NU314 (Series-A9),Roller Bearings,48,13,6937,Essential,1825,Anti-Corrosion VCI Wrap,Yes,25,Units
+P018,Needle Roller Cam Follower (Series-A1),Roller Bearings,27,11,25191,Desirable,1825,Anti-Corrosion VCI Wrap,Yes,15,Units
+P019,Crossed Roller Robot Joint Bearing (Series-A2),Roller Bearings,115,12,6107,Vital,1825,Anti-Corrosion VCI Wrap,No,23,Units
+P020,Spherical Press Roller Bearing 22226 (Series-B3),Roller Bearings,53,21,24471,Desirable,1825,Anti-Corrosion VCI Wrap,Yes,26,Units
+P021,Tapered Roller Bearing 32218 (Series-B4),Roller Bearings,2,7,8682,Desirable,1825,Anti-Corrosion VCI Wrap,Yes,14,Units
+P022,Cylindrical Roller Bearing NU314 (Series-B5),Roller Bearings,5,15,14530,Essential,1825,Anti-Corrosion VCI Wrap,Yes,19,Units
+P023,Needle Roller Cam Follower (Series-B6),Roller Bearings,16,7,22487,Vital,1825,Anti-Corrosion VCI Wrap,No,16,Units
+P024,Crossed Roller Robot Joint Bearing (Series-B7),Roller Bearings,31,7,20653,Vital,1825,Anti-Corrosion VCI Wrap,Yes,13,Units
+P025,Spherical Press Roller Bearing 22226 (Series-C8),Roller Bearings,44,7,5822,Essential,1825,Anti-Corrosion VCI Wrap,Yes,19,Units
+P026,Tapered Roller Bearing 32218 (Series-C9),Roller Bearings,42,20,22900,Desirable,1825,Anti-Corrosion VCI Wrap,Yes,26,Units
+P027,Cylindrical Roller Bearing NU314 (Series-C1),Roller Bearings,33,11,12748,Desirable,1825,Anti-Corrosion VCI Wrap,Yes,19,Units
+P028,Needle Roller Cam Follower (Series-C2),Roller Bearings,51,18,12274,Essential,1825,Anti-Corrosion VCI Wrap,Yes,27,Units
+P029,Heavy-Duty Steel-Cord Conveyor Belt (Series-A3),Conveyor Belts,240,37,6253,Desirable,1095,Cool Dark Belt Rack,Yes,48,Meters
+P030,Modular Polyacetal Skid Belt (Series-A4),Conveyor Belts,74,31,12496,Desirable,1095,Cool Dark Belt Rack,Yes,35,Meters
+P031,HTD Timing Conveyor Belt 14M (Series-A5),Conveyor Belts,18,30,3385,Essential,1095,Cool Dark Belt Rack,Yes,35,Meters
+P032,Heat-Resistant Oven Mesh Belt (Series-A6),Conveyor Belts,13,17,15912,Essential,1095,Cool Dark Belt Rack,Yes,28,Meters
+P033,Anti-Static Trim Track Belt (Series-A7),Conveyor Belts,24,24,18921,Essential,1095,Cool Dark Belt Rack,Yes,31,Meters
+P034,Heavy-Duty Steel-Cord Conveyor Belt (Series-B8),Conveyor Belts,49,30,3707,Essential,1095,Cool Dark Belt Rack,Yes,35,Meters
+P035,Modular Polyacetal Skid Belt (Series-B9),Conveyor Belts,35,26,5686,Essential,1095,Cool Dark Belt Rack,Yes,31,Meters
+P036,HTD Timing Conveyor Belt 14M (Series-B1),Conveyor Belts,45,35,14260,Essential,1095,Cool Dark Belt Rack,Yes,40,Meters
+P037,Heat-Resistant Oven Mesh Belt (Series-B2),Conveyor Belts,67,27,13167,Essential,1095,Cool Dark Belt Rack,Yes,39,Meters
+P038,Anti-Static Trim Track Belt (Series-B3),Conveyor Belts,56,19,6130,Essential,1095,Cool Dark Belt Rack,Yes,29,Meters
+P039,Heavy-Duty Steel-Cord Conveyor Belt (Series-C4),Conveyor Belts,145,20,10985,Vital,1095,Cool Dark Belt Rack,Yes,29,Meters
+P040,Modular Polyacetal Skid Belt (Series-C5),Conveyor Belts,61,26,3669,Desirable,1095,Cool Dark Belt Rack,Yes,30,Meters
+P041,HTD Timing Conveyor Belt 14M (Series-C6),Conveyor Belts,4,45,4587,Desirable,1095,Cool Dark Belt Rack,Yes,49,Meters
+P042,Heat-Resistant Oven Mesh Belt (Series-C7),Conveyor Belts,22,39,16795,Desirable,1095,Cool Dark Belt Rack,Yes,48,Meters
+P043,Viton High-Temp Ram Seal Kit (Series-A8),Hydraulic Seals,14,7,6274,Essential,730,UV-Shielded Seal Cabinet,Yes,19,Kits
+P044,Piston Rod U-Cup Seal 120mm (Series-A9),Hydraulic Seals,25,7,2629,Essential,730,UV-Shielded Seal Cabinet,Yes,15,Kits
+P045,PTFE Rotary Union Seal (Series-A1),Hydraulic Seals,55,19,2098,Vital,730,UV-Shielded Seal Cabinet,Yes,28,Kits
+P046,Press Cushion Chevron Packing (Series-A2),Hydraulic Seals,33,6,2263,Essential,730,UV-Shielded Seal Cabinet,Yes,16,Kits
+P047,High-Pressure Manifold O-Ring Kit (Series-A3),Hydraulic Seals,54,19,7359,Desirable,730,UV-Shielded Seal Cabinet,Yes,29,Kits
+P048,Viton High-Temp Ram Seal Kit (Series-B4),Hydraulic Seals,26,7,3309,Vital,730,UV-Shielded Seal Cabinet,Yes,13,Kits
+P049,Piston Rod U-Cup Seal 120mm (Series-B5),Hydraulic Seals,85,6,2862,Vital,730,UV-Shielded Seal Cabinet,No,17,Kits
+P050,PTFE Rotary Union Seal (Series-B6),Hydraulic Seals,20,8,1949,Essential,730,UV-Shielded Seal Cabinet,Yes,13,Kits
+P051,Press Cushion Chevron Packing (Series-B7),Hydraulic Seals,14,19,5516,Vital,730,UV-Shielded Seal Cabinet,Yes,31,Kits
+P052,High-Pressure Manifold O-Ring Kit (Series-B8),Hydraulic Seals,4,7,5532,Vital,730,UV-Shielded Seal Cabinet,No,11,Kits
+P053,Viton High-Temp Ram Seal Kit (Series-C9),Hydraulic Seals,13,9,6034,Vital,730,UV-Shielded Seal Cabinet,No,21,Kits
+P054,Piston Rod U-Cup Seal 120mm (Series-C1),Hydraulic Seals,32,16,1029,Essential,730,UV-Shielded Seal Cabinet,Yes,25,Kits
+P055,PTFE Rotary Union Seal (Series-C2),Hydraulic Seals,48,14,6260,Essential,730,UV-Shielded Seal Cabinet,Yes,22,Kits
+P056,Press Cushion Chevron Packing (Series-C3),Hydraulic Seals,24,8,3118,Essential,730,UV-Shielded Seal Cabinet,Yes,15,Kits
+P057,AC Servo Axis Drive Motor 7.5kW (Series-A4),Electric Motors,36,19,95189,Essential,1825,Dry Palletized Electrical Bay,Yes,31,Units
+P058,IE4 Inverter-Duty Induction Motor 22kW (Series-A5),Electric Motors,38,20,97651,Essential,1825,Dry Palletized Electrical Bay,Yes,25,Units
+P059,Brushless DC Conveyor Gearmotor (Series-A6),Electric Motors,70,6,83543,Essential,1825,Dry Palletized Electrical Bay,Yes,14,Units
+P060,High-Torque Spindle Motor 15kW (Series-A7),Electric Motors,29,10,70041,Essential,1825,Dry Palletized Electrical Bay,Yes,17,Units
+P061,Explosion-Proof Paint Booth Motor (Series-A8),Electric Motors,1,22,65412,Vital,1825,Dry Palletized Electrical Bay,No,29,Units
+P062,AC Servo Axis Drive Motor 7.5kW (Series-B9),Electric Motors,2,7,65425,Essential,1825,Dry Palletized Electrical Bay,Yes,11,Units
+P063,IE4 Inverter-Duty Induction Motor 22kW (Series-B1),Electric Motors,25,20,128084,Vital,1825,Dry Palletized Electrical Bay,Yes,30,Units
+P064,Brushless DC Conveyor Gearmotor (Series-B2),Electric Motors,36,19,34875,Essential,1825,Dry Palletized Electrical Bay,Yes,26,Units
+P065,High-Torque Spindle Motor 15kW (Series-B3),Electric Motors,39,11,91630,Vital,1825,Dry Palletized Electrical Bay,No,17,Units
+P066,Explosion-Proof Paint Booth Motor (Series-B4),Electric Motors,36,8,64509,Essential,1825,Dry Palletized Electrical Bay,Yes,17,Units
+P067,AC Servo Axis Drive Motor 7.5kW (Series-C5),Electric Motors,48,12,56813,Vital,1825,Dry Palletized Electrical Bay,No,23,Units
+P068,IE4 Inverter-Duty Induction Motor 22kW (Series-C6),Electric Motors,22,10,130596,Vital,1825,Dry Palletized Electrical Bay,No,16,Units
+P069,Brushless DC Conveyor Gearmotor (Series-C7),Electric Motors,54,9,131947,Essential,1825,Dry Palletized Electrical Bay,Yes,18,Units
+P070,High-Torque Spindle Motor 15kW (Series-C8),Electric Motors,58,22,52492,Essential,1825,Dry Palletized Electrical Bay,Yes,30,Units
+P071,CuCrZr Spot Weld Cap 16mm (Series-A9),Welding Electrodes,17,35,5184,Vital,540,Low-Humidity Welding Store,No,47,Boxes
+P072,MIG Copper-Coated Wire Spool 1.2mm (Series-A1),Welding Electrodes,12,25,4959,Desirable,540,Low-Humidity Welding Store,Yes,35,Boxes
+P073,Tungsten TIG Electrode Pack (Series-A2),Welding Electrodes,38,33,5860,Essential,540,Low-Humidity Welding Store,Yes,43,Boxes
+P074,Projection Weld Die Insert (Series-A3),Welding Electrodes,67,28,3956,Vital,540,Low-Humidity Welding Store,No,40,Boxes
+P075,Robotic Electrode Shunt Strap (Series-A4),Welding Electrodes,93,44,3707,Desirable,540,Low-Humidity Welding Store,Yes,56,Boxes
+P076,CuCrZr Spot Weld Cap 16mm (Series-B5),Welding Electrodes,49,21,3841,Desirable,540,Low-Humidity Welding Store,Yes,25,Boxes
+P077,MIG Copper-Coated Wire Spool 1.2mm (Series-B6),Welding Electrodes,76,44,5399,Essential,540,Low-Humidity Welding Store,Yes,50,Boxes
+P078,Tungsten TIG Electrode Pack (Series-B7),Welding Electrodes,64,24,3220,Vital,540,Low-Humidity Welding Store,Yes,33,Boxes
+P079,Projection Weld Die Insert (Series-B8),Welding Electrodes,100,21,5090,Desirable,540,Low-Humidity Welding Store,Yes,25,Boxes
+P080,Robotic Electrode Shunt Strap (Series-B9),Welding Electrodes,45,32,2766,Vital,540,Low-Humidity Welding Store,No,40,Boxes
+P081,CuCrZr Spot Weld Cap 16mm (Series-C1),Welding Electrodes,2,16,5069,Essential,540,Low-Humidity Welding Store,Yes,28,Boxes
+P082,MIG Copper-Coated Wire Spool 1.2mm (Series-C2),Welding Electrodes,36,42,4841,Vital,540,Low-Humidity Welding Store,No,52,Boxes
+P083,Tungsten TIG Electrode Pack (Series-C3),Welding Electrodes,38,33,3279,Essential,540,Low-Humidity Welding Store,Yes,42,Boxes
+P084,Projection Weld Die Insert (Series-C4),Welding Electrodes,55,21,1891,Vital,540,Low-Humidity Welding Store,Yes,33,Boxes
+P085,Inductive Proximity Sensor M12 (Series-A5),Industrial Sensors,25,10,21904,Essential,1460,ESD-Safe Electronics Bin,Yes,21,Units
+P086,24-Bit Absolute Spindle Encoder (Series-A6),Industrial Sensors,28,6,17013,Vital,1460,ESD-Safe Electronics Bin,No,17,Units
+P087,Optical Safety Light Curtain (Series-A7),Industrial Sensors,25,9,32580,Essential,1460,ESD-Safe Electronics Bin,Yes,21,Units
+P088,Type-K High-Temp Thermocouple (Series-A8),Industrial Sensors,49,18,8573,Desirable,1460,ESD-Safe Electronics Bin,Yes,23,Units
+P089,Tri-Axial Piezo Vibration Accelerometer (Series-A9),Industrial Sensors,90,10,25348,Essential,1460,ESD-Safe Electronics Bin,Yes,18,Units
+P090,Inductive Proximity Sensor M12 (Series-B1),Industrial Sensors,37,13,36610,Essential,1460,ESD-Safe Electronics Bin,Yes,24,Units
+P091,24-Bit Absolute Spindle Encoder (Series-B2),Industrial Sensors,1,9,17065,Desirable,1460,ESD-Safe Electronics Bin,Yes,20,Units
+P092,Optical Safety Light Curtain (Series-B3),Industrial Sensors,8,15,6769,Desirable,1460,ESD-Safe Electronics Bin,Yes,23,Units
+P093,Type-K High-Temp Thermocouple (Series-B4),Industrial Sensors,14,9,24249,Essential,1460,ESD-Safe Electronics Bin,Yes,14,Units
+P094,Tri-Axial Piezo Vibration Accelerometer (Series-B5),Industrial Sensors,40,11,27288,Vital,1460,ESD-Safe Electronics Bin,No,20,Units
+P095,Inductive Proximity Sensor M12 (Series-C6),Industrial Sensors,45,19,16315,Vital,1460,ESD-Safe Electronics Bin,No,26,Units
+P096,24-Bit Absolute Spindle Encoder (Series-C7),Industrial Sensors,46,20,7634,Essential,1460,ESD-Safe Electronics Bin,Yes,27,Units
+P097,Optical Safety Light Curtain (Series-C8),Industrial Sensors,50,17,16930,Vital,1460,ESD-Safe Electronics Bin,No,23,Units
+P098,Harmonic Drive Robot Wrist Reducer (Series-A9),Gearboxes,43,18,141171,Vital,1825,Heavy Mechanical Bay,No,23,Units
+P099,Planetary Servo Gearbox 10:1 (Series-A1),Gearboxes,57,12,125962,Desirable,1825,Heavy Mechanical Bay,Yes,19,Units
+P100,Helical Bevel Conveyor Reducer (Series-A2),Gearboxes,23,12,175246,Vital,1825,Heavy Mechanical Bay,No,21,Units
+P101,Cycloidal Turntable Gearbox (Series-A3),Gearboxes,3,15,127730,Vital,1825,Heavy Mechanical Bay,No,25,Units
+P102,Right-Angle Worm Transfer Box (Series-A4),Gearboxes,8,17,165003,Vital,1825,Heavy Mechanical Bay,Yes,28,Units
+P103,Harmonic Drive Robot Wrist Reducer (Series-B5),Gearboxes,26,22,42715,Vital,1825,Heavy Mechanical Bay,No,28,Units
+P104,Planetary Servo Gearbox 10:1 (Series-B6),Gearboxes,27,10,78748,Vital,1825,Heavy Mechanical Bay,No,21,Units
+P105,Helical Bevel Conveyor Reducer (Series-B7),Gearboxes,38,12,183110,Vital,1825,Heavy Mechanical Bay,Yes,16,Units
+P106,Cycloidal Turntable Gearbox (Series-B8),Gearboxes,30,9,108680,Vital,1825,Heavy Mechanical Bay,No,19,Units
+P107,Right-Angle Worm Transfer Box (Series-B9),Gearboxes,32,15,40796,Vital,1825,Heavy Mechanical Bay,No,24,Units
+P108,Harmonic Drive Robot Wrist Reducer (Series-C1),Gearboxes,39,8,149910,Essential,1825,Heavy Mechanical Bay,Yes,18,Units
+P109,Planetary Servo Gearbox 10:1 (Series-C2),Gearboxes,40,6,90165,Essential,1825,Heavy Mechanical Bay,Yes,10,Units
+P110,Helical Bevel Conveyor Reducer (Series-C3),Gearboxes,31,6,140564,Essential,1825,Heavy Mechanical Bay,Yes,18,Units
+P111,Axial Piston Variable Pump A10VSO (Series-A4),Hydraulic Pumps,1,6,37610,Essential,1460,Sealed Oil-Free Crate,Yes,12,Units
+P112,High-Pressure Vane Booster Pump (Series-A5),Hydraulic Pumps,8,18,31113,Vital,1460,Sealed Oil-Free Crate,No,25,Units
+P113,CNC High-Flow Coolant Pump (Series-A6),Hydraulic Pumps,14,9,103984,Vital,1460,Sealed Oil-Free Crate,No,17,Units
+P114,Gear Lubrication Metering Pump (Series-A7),Hydraulic Pumps,32,16,42337,Essential,1460,Sealed Oil-Free Crate,Yes,20,Units
+P115,E-Coat Diaphragm Transfer Pump (Series-A8),Hydraulic Pumps,41,20,72318,Vital,1460,Sealed Oil-Free Crate,No,31,Units
+P116,Axial Piston Variable Pump A10VSO (Series-B9),Hydraulic Pumps,41,12,100198,Vital,1460,Sealed Oil-Free Crate,No,22,Units
+P117,High-Pressure Vane Booster Pump (Series-B1),Hydraulic Pumps,26,12,82275,Essential,1460,Sealed Oil-Free Crate,Yes,23,Units
+P118,CNC High-Flow Coolant Pump (Series-B2),Hydraulic Pumps,23,14,133356,Desirable,1460,Sealed Oil-Free Crate,Yes,18,Units
+P119,Gear Lubrication Metering Pump (Series-B3),Hydraulic Pumps,90,7,111344,Essential,1460,Sealed Oil-Free Crate,Yes,18,Units
+P120,E-Coat Diaphragm Transfer Pump (Series-B4),Hydraulic Pumps,28,14,54293,Essential,1460,Sealed Oil-Free Crate,Yes,25,Units
+P121,Axial Piston Variable Pump A10VSO (Series-C5),Hydraulic Pumps,4,14,122134,Vital,1460,Sealed Oil-Free Crate,No,23,Units
+P122,High-Pressure Vane Booster Pump (Series-C6),Hydraulic Pumps,2,13,28268,Essential,1460,Sealed Oil-Free Crate,Yes,20,Units
+P123,CNC High-Flow Coolant Pump (Series-C7),Hydraulic Pumps,27,17,93126,Essential,1460,Sealed Oil-Free Crate,Yes,29,Units
+P124,VFD Cabinet Axial Cooling Fan 24V (Series-A8),Cooling Fans,30,17,14410,Essential,1095,Dry Dust-Free Shelf,Yes,26,Units
+P125,RTO Thermal Blower Impeller Fan (Series-A9),Cooling Fans,33,13,11389,Essential,1095,Dry Dust-Free Shelf,Yes,17,Units
+P126,Spindle Chiller Condenser Fan (Series-A1),Cooling Fans,30,8,15640,Essential,1095,Dry Dust-Free Shelf,Yes,19,Units
+P127,Servo Amplifier Blower Module (Series-A2),Cooling Fans,34,12,11037,Desirable,1095,Dry Dust-Free Shelf,Yes,21,Units
+P128,Compressor Radiator Cooling Fan (Series-A3),Cooling Fans,44,15,6894,Desirable,1095,Dry Dust-Free Shelf,Yes,20,Units
+P129,VFD Cabinet Axial Cooling Fan 24V (Series-B4),Cooling Fans,48,7,16041,Essential,1095,Dry Dust-Free Shelf,Yes,16,Units
+P130,RTO Thermal Blower Impeller Fan (Series-B5),Cooling Fans,50,17,12111,Desirable,1095,Dry Dust-Free Shelf,Yes,29,Units
+P131,Spindle Chiller Condenser Fan (Series-B6),Cooling Fans,1,8,11643,Essential,1095,Dry Dust-Free Shelf,Yes,18,Units
+P132,Servo Amplifier Blower Module (Series-B7),Cooling Fans,8,17,2736,Desirable,1095,Dry Dust-Free Shelf,Yes,21,Units
+P133,Compressor Radiator Cooling Fan (Series-B8),Cooling Fans,22,20,8333,Desirable,1095,Dry Dust-Free Shelf,Yes,29,Units
+P134,VFD Cabinet Axial Cooling Fan 24V (Series-C9),Cooling Fans,35,8,15827,Essential,1095,Dry Dust-Free Shelf,Yes,17,Units
+P135,RTO Thermal Blower Impeller Fan (Series-C1),Cooling Fans,25,10,16213,Desirable,1095,Dry Dust-Free Shelf,Yes,19,Units
+P136,Spindle Chiller Condenser Fan (Series-C2),Cooling Fans,14,8,4340,Vital,1095,Dry Dust-Free Shelf,No,12,Units
+P137,Proportional Ram Valve 4WRE (Series-A3),Pressure Valves,30,18,36049,Vital,1460,Clean Hydraulic Bin,No,24,Units
+P138,Pilot-Operated Relief Valve 350Bar (Series-A4),Pressure Valves,25,6,33555,Vital,1460,Clean Hydraulic Bin,Yes,15,Units
+P139,Solenoid Directional Spool Valve (Series-A5),Pressure Valves,150,19,30520,Essential,1460,Clean Hydraulic Bin,Yes,30,Units
+P140,Pneumatic Air-Prep Regulator Valve (Series-A6),Pressure Valves,24,10,43027,Vital,1460,Clean Hydraulic Bin,No,16,Units
+P141,Hydraulic Check Cartridge Valve (Series-A7),Pressure Valves,1,19,27865,Vital,1460,Clean Hydraulic Bin,Yes,28,Units
+P142,Proportional Ram Valve 4WRE (Series-B8),Pressure Valves,11,14,19689,Vital,1460,Clean Hydraulic Bin,No,25,Units
+P143,Pilot-Operated Relief Valve 350Bar (Series-B9),Pressure Valves,17,13,46786,Vital,1460,Clean Hydraulic Bin,No,17,Units
+P144,Solenoid Directional Spool Valve (Series-B1),Pressure Valves,34,8,40000,Vital,1460,Clean Hydraulic Bin,Yes,20,Units
+P145,Pneumatic Air-Prep Regulator Valve (Series-B2),Pressure Valves,56,17,27479,Vital,1460,Clean Hydraulic Bin,No,28,Units
+P146,Hydraulic Check Cartridge Valve (Series-B3),Pressure Valves,29,8,47250,Vital,1460,Clean Hydraulic Bin,No,15,Units
+P147,Proportional Ram Valve 4WRE (Series-C4),Pressure Valves,17,9,12839,Vital,1460,Clean Hydraulic Bin,Yes,15,Units
+P148,Pilot-Operated Relief Valve 350Bar (Series-C5),Pressure Valves,41,14,42756,Vital,1460,Clean Hydraulic Bin,No,19,Units
+P149,Solenoid Directional Spool Valve (Series-C6),Pressure Valves,54,10,25357,Essential,1460,Clean Hydraulic Bin,Yes,18,Units
+P150,Electrostatic Paint Bell Atomizer (Series-A7),Robot Nozzles,27,9,16820,Vital,900,ESD / Precision Tool Crib,Yes,13,Units
+P151,Laser Brazing Ceramic Shield Nozzle (Series-A8),Robot Nozzles,8,13,18428,Essential,900,ESD / Precision Tool Crib,Yes,24,Units
+P152,MIG Torch Gas Diffuser & Nozzle (Series-A9),Robot Nozzles,3,13,14312,Desirable,900,ESD / Precision Tool Crib,Yes,20,Units
+P153,PVC Underbody Sealant Spray Tip (Series-A1),Robot Nozzles,18,12,1260,Essential,900,ESD / Precision Tool Crib,Yes,20,Units
+P154,Compressed Air Blow-Off Venturi Nozzle (Series-A2),Robot Nozzles,17,10,7699,Vital,900,ESD / Precision Tool Crib,No,15,Units
+P155,Electrostatic Paint Bell Atomizer (Series-B3),Robot Nozzles,51,17,7105,Vital,900,ESD / Precision Tool Crib,No,29,Units
+P156,Laser Brazing Ceramic Shield Nozzle (Series-B4),Robot Nozzles,54,16,3876,Vital,900,ESD / Precision Tool Crib,Yes,24,Units
+P157,MIG Torch Gas Diffuser & Nozzle (Series-B5),Robot Nozzles,34,10,1401,Essential,900,ESD / Precision Tool Crib,Yes,14,Units
+P158,PVC Underbody Sealant Spray Tip (Series-B6),Robot Nozzles,35,17,5645,Vital,900,ESD / Precision Tool Crib,No,22,Units
+P159,Compressed Air Blow-Off Venturi Nozzle (Series-B7),Robot Nozzles,110,10,16689,Vital,900,ESD / Precision Tool Crib,Yes,22,Units
+P160,Electrostatic Paint Bell Atomizer (Series-C8),Robot Nozzles,58,22,8639,Vital,900,ESD / Precision Tool Crib,No,28,Units
+P161,Laser Brazing Ceramic Shield Nozzle (Series-C9),Robot Nozzles,6,18,13799,Vital,900,ESD / Precision Tool Crib,No,26,Units
+P162,MIG Torch Gas Diffuser & Nozzle (Series-C1),Robot Nozzles,1,11,4149,Vital,900,ESD / Precision Tool Crib,Yes,23,Units
+P163,3-Phase VFD Drive Module 30kW (Series-A2),Motor Controllers,20,18,138094,Vital,1460,ESD Climate-Controlled Vault,No,22,Units
+P164,Dual-Axis CNC Servo Amplifier (Series-A3),Motor Controllers,42,15,80627,Vital,1460,ESD Climate-Controlled Vault,No,22,Units
+P165,Soft-Starter Contactor Controller (Series-A4),Motor Controllers,25,11,76215,Essential,1460,ESD Climate-Controlled Vault,Yes,18,Units
+P166,Brushless Conveyor Drive Card (Series-A5),Motor Controllers,40,6,74991,Essential,1460,ESD Climate-Controlled Vault,Yes,18,Units
+P167,Safety PLC I/O Control Module (Series-A6),Motor Controllers,33,21,117946,Vital,1460,ESD Climate-Controlled Vault,No,28,Units
+P168,3-Phase VFD Drive Module 30kW (Series-B7),Motor Controllers,24,9,117892,Vital,1460,ESD Climate-Controlled Vault,Yes,13,Units
+P169,Dual-Axis CNC Servo Amplifier (Series-B8),Motor Controllers,136,22,136385,Essential,1460,ESD Climate-Controlled Vault,Yes,34,Units
+P170,Soft-Starter Contactor Controller (Series-B9),Motor Controllers,20,8,138203,Vital,1460,ESD Climate-Controlled Vault,No,18,Units
+P171,Brushless Conveyor Drive Card (Series-B1),Motor Controllers,12,22,32246,Essential,1460,ESD Climate-Controlled Vault,Yes,31,Units
+P172,Safety PLC I/O Control Module (Series-B2),Motor Controllers,15,18,47057,Desirable,1460,ESD Climate-Controlled Vault,Yes,22,Units
+P173,3-Phase VFD Drive Module 30kW (Series-C3),Motor Controllers,18,15,119900,Vital,1460,ESD Climate-Controlled Vault,No,21,Units
+P174,Dual-Axis CNC Servo Amplifier (Series-C4),Motor Controllers,44,20,137885,Essential,1460,ESD Climate-Controlled Vault,Yes,26,Units
+P175,Soft-Starter Contactor Controller (Series-C5),Motor Controllers,54,21,73038,Essential,1460,ESD Climate-Controlled Vault,Yes,33,Units
+P176,Heavy-Duty Poly-V Belt 8PK (Series-A6),Drive Belts,39,12,5323,Essential,730,Dry Ambient Shelf,Yes,24,Units
+P177,Synchronous Toothed Timing Belt (Series-A7),Drive Belts,32,20,2788,Essential,730,Dry Ambient Shelf,Yes,24,Units
+P178,Variable-Speed Wedge Belt SPB (Series-A8),Drive Belts,38,20,5115,Desirable,730,Dry Ambient Shelf,Yes,27,Units
+P179,Compressor Multi-Rib Drive Belt (Series-A9),Drive Belts,145,22,2454,Desirable,730,Dry Ambient Shelf,Yes,29,Units
+P180,Spindle High-Speed Flat Belt (Series-A1),Drive Belts,53,13,1329,Vital,730,Dry Ambient Shelf,Yes,24,Units
+P181,Heavy-Duty Poly-V Belt 8PK (Series-B2),Drive Belts,0,7,4599,Desirable,730,Dry Ambient Shelf,Yes,14,Units
+P182,Synchronous Toothed Timing Belt (Series-B3),Drive Belts,2,18,4877,Essential,730,Dry Ambient Shelf,Yes,24,Units
+P183,Variable-Speed Wedge Belt SPB (Series-B4),Drive Belts,25,19,1812,Essential,730,Dry Ambient Shelf,Yes,27,Units
+P184,Compressor Multi-Rib Drive Belt (Series-B5),Drive Belts,42,13,2932,Desirable,730,Dry Ambient Shelf,Yes,19,Units
+P185,Spindle High-Speed Flat Belt (Series-B6),Drive Belts,23,9,4117,Desirable,730,Dry Ambient Shelf,Yes,16,Units
+P186,Heavy-Duty Poly-V Belt 8PK (Series-C7),Drive Belts,49,15,1601,Vital,730,Dry Ambient Shelf,Yes,26,Units
+P187,Synchronous Toothed Timing Belt (Series-C8),Drive Belts,15,7,4723,Desirable,730,Dry Ambient Shelf,Yes,11,Units
+P188,Variable-Speed Wedge Belt SPB (Series-C9),Drive Belts,41,12,3137,Vital,730,Dry Ambient Shelf,No,23,Units
+P189,BIW Hemming Clamp Cylinder 63mm (Series-A1),Pneumatic Cylinders,99,21,22929,Vital,1460,Clean Mechanical Rack,Yes,33,Units
+P190,Compact Guided Rod Cylinder (Series-A2),Pneumatic Cylinders,36,14,22067,Desirable,1460,Clean Mechanical Rack,Yes,21,Units
+P191,ISO 15552 Tie-Rod Actuator (Series-A3),Pneumatic Cylinders,3,7,25294,Essential,1460,Clean Mechanical Rack,Yes,17,Units
+P192,Rotary Indexing Air Cylinder (Series-A4),Pneumatic Cylinders,10,18,19671,Desirable,1460,Clean Mechanical Rack,Yes,27,Units
+P193,Weld-Gun Equalizing Air Cylinder (Series-A5),Pneumatic Cylinders,10,8,8506,Vital,1460,Clean Mechanical Rack,No,19,Units
+P194,BIW Hemming Clamp Cylinder 63mm (Series-B6),Pneumatic Cylinders,31,17,28901,Vital,1460,Clean Mechanical Rack,No,23,Units
+P195,Compact Guided Rod Cylinder (Series-B7),Pneumatic Cylinders,41,9,15399,Vital,1460,Clean Mechanical Rack,Yes,20,Units
+P196,ISO 15552 Tie-Rod Actuator (Series-B8),Pneumatic Cylinders,24,12,5904,Essential,1460,Clean Mechanical Rack,Yes,21,Units
+P197,Rotary Indexing Air Cylinder (Series-B9),Pneumatic Cylinders,60,17,4392,Essential,1460,Clean Mechanical Rack,Yes,28,Units
+P198,Weld-Gun Equalizing Air Cylinder (Series-B1),Pneumatic Cylinders,30,14,29221,Essential,1460,Clean Mechanical Rack,Yes,26,Units
+P199,BIW Hemming Clamp Cylinder 63mm (Series-C2),Pneumatic Cylinders,100,9,21455,Essential,1460,Clean Mechanical Rack,Yes,20,Units
+P200,Compact Guided Rod Cylinder (Series-C3),Pneumatic Cylinders,20,7,7958,Essential,1460,Clean Mechanical Rack,Yes,18,Units

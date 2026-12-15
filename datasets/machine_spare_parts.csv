@@ -1,0 +1,437 @@
+machine_id,part_id,quantity_required,replacement_frequency_days,dependency_level,component_function
+M001,P007,2,60,Secondary,High-speed spindle & shaft radial support
+M001,P175,2,120,Secondary,Closed-loop VFD & servo amplifier power stage
+M001,P092,2,60,Auxiliary,"Closed-loop position, thermal & vibration feedback"
+M001,P121,2,120,Primary,Pressurized hydraulic & coolant circuit delivery
+M001,P135,2,365,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M001,P087,2,120,Secondary,"Closed-loop position, thermal & vibration feedback"
+M001,P113,3,45,Primary,Pressurized hydraulic & coolant circuit delivery
+M001,P010,3,180,Primary,High-speed spindle & shaft radial support
+M002,P009,1,90,Auxiliary,High-speed spindle & shaft radial support
+M002,P168,1,270,Primary,Closed-loop VFD & servo amplifier power stage
+M002,P086,4,120,Primary,"Closed-loop position, thermal & vibration feedback"
+M002,P114,2,120,Secondary,Pressurized hydraulic & coolant circuit delivery
+M002,P127,2,120,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M002,P010,3,365,Primary,High-speed spindle & shaft radial support
+M002,P122,4,90,Secondary,Pressurized hydraulic & coolant circuit delivery
+M002,P135,1,90,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M003,P012,3,45,Secondary,High-speed spindle & shaft radial support
+M003,P174,4,90,Secondary,Closed-loop VFD & servo amplifier power stage
+M003,P096,1,120,Secondary,"Closed-loop position, thermal & vibration feedback"
+M003,P111,3,180,Secondary,Pressurized hydraulic & coolant circuit delivery
+M003,P124,1,60,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M003,P170,1,60,Primary,Closed-loop VFD & servo amplifier power stage
+M003,P003,1,45,Primary,High-speed spindle & shaft radial support
+M003,P165,3,60,Secondary,Closed-loop VFD & servo amplifier power stage
+M004,P004,2,60,Primary,High-speed spindle & shaft radial support
+M004,P169,2,60,Secondary,Closed-loop VFD & servo amplifier power stage
+M004,P091,4,270,Auxiliary,"Closed-loop position, thermal & vibration feedback"
+M004,P115,1,365,Primary,Pressurized hydraulic & coolant circuit delivery
+M004,P125,3,270,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M004,P131,3,270,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M004,P007,1,90,Secondary,High-speed spindle & shaft radial support
+M004,P111,3,270,Secondary,Pressurized hydraulic & coolant circuit delivery
+M005,P008,3,90,Secondary,High-speed spindle & shaft radial support
+M005,P175,2,45,Secondary,Closed-loop VFD & servo amplifier power stage
+M005,P092,2,90,Auxiliary,"Closed-loop position, thermal & vibration feedback"
+M005,P114,3,365,Secondary,Pressurized hydraulic & coolant circuit delivery
+M005,P132,3,120,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M005,P173,2,180,Primary,Closed-loop VFD & servo amplifier power stage
+M005,P122,4,365,Secondary,Pressurized hydraulic & coolant circuit delivery
+M005,P086,2,90,Primary,"Closed-loop position, thermal & vibration feedback"
+M006,P083,3,270,Secondary,High-current BIW resistance & arc fusion contact
+M006,P162,2,365,Primary,Precision spray atomization & shield gas delivery
+M006,P098,3,120,Primary,Precision torque multiplication & backlash control
+M006,P094,4,90,Primary,"Closed-loop position, thermal & vibration feedback"
+M006,P197,1,120,Secondary,Fixture clamping & linear actuator stroke
+M006,P158,1,120,Primary,Precision spray atomization & shield gas delivery
+M006,P075,2,270,Auxiliary,High-current BIW resistance & arc fusion contact
+M006,P106,2,45,Primary,Precision torque multiplication & backlash control
+M007,P071,11,45,Primary,High-current BIW resistance & arc fusion contact
+M007,P159,4,90,Primary,Precision spray atomization & shield gas delivery
+M007,P110,2,270,Secondary,Precision torque multiplication & backlash control
+M007,P089,3,120,Secondary,"Closed-loop position, thermal & vibration feedback"
+M007,P189,1,60,Primary,Fixture clamping & linear actuator stroke
+M007,P093,1,120,Secondary,"Closed-loop position, thermal & vibration feedback"
+M007,P199,1,180,Secondary,Fixture clamping & linear actuator stroke
+M007,P105,4,60,Primary,Precision torque multiplication & backlash control
+M008,P080,6,45,Primary,High-current BIW resistance & arc fusion contact
+M008,P159,1,270,Primary,Precision spray atomization & shield gas delivery
+M008,P107,2,45,Primary,Precision torque multiplication & backlash control
+M008,P096,1,90,Secondary,"Closed-loop position, thermal & vibration feedback"
+M008,P192,1,120,Auxiliary,Fixture clamping & linear actuator stroke
+M008,P196,2,365,Secondary,Fixture clamping & linear actuator stroke
+M008,P109,1,365,Secondary,Precision torque multiplication & backlash control
+M008,P108,4,365,Secondary,Precision torque multiplication & backlash control
+M009,P072,4,45,Auxiliary,High-current BIW resistance & arc fusion contact
+M009,P159,4,45,Primary,Precision spray atomization & shield gas delivery
+M009,P098,1,120,Primary,Precision torque multiplication & backlash control
+M009,P086,1,45,Primary,"Closed-loop position, thermal & vibration feedback"
+M009,P191,1,365,Secondary,Fixture clamping & linear actuator stroke
+M009,P198,2,180,Secondary,Fixture clamping & linear actuator stroke
+M009,P154,3,90,Primary,Precision spray atomization & shield gas delivery
+M009,P190,2,60,Auxiliary,Fixture clamping & linear actuator stroke
+M010,P078,10,120,Primary,High-current BIW resistance & arc fusion contact
+M010,P157,2,60,Secondary,Precision spray atomization & shield gas delivery
+M010,P110,1,45,Secondary,Precision torque multiplication & backlash control
+M010,P095,1,90,Primary,"Closed-loop position, thermal & vibration feedback"
+M010,P190,1,60,Auxiliary,Fixture clamping & linear actuator stroke
+M010,P082,10,270,Primary,High-current BIW resistance & arc fusion contact
+M010,P075,6,270,Auxiliary,High-current BIW resistance & arc fusion contact
+M010,P102,4,120,Primary,Precision torque multiplication & backlash control
+M011,P054,3,60,Secondary,High-pressure fluid containment & cylinder wiping
+M011,P117,3,365,Secondary,Pressurized hydraulic & coolant circuit delivery
+M011,P139,1,45,Secondary,Proportional flow & over-pressure safety regulation
+M011,P016,4,365,Secondary,Heavy load ram & journal load distribution
+M011,P089,3,120,Secondary,"Closed-loop position, thermal & vibration feedback"
+M011,P149,4,90,Secondary,Proportional flow & over-pressure safety regulation
+M011,P044,3,60,Secondary,High-pressure fluid containment & cylinder wiping
+M011,P118,3,45,Auxiliary,Pressurized hydraulic & coolant circuit delivery
+M012,P043,4,90,Secondary,High-pressure fluid containment & cylinder wiping
+M012,P118,2,45,Auxiliary,Pressurized hydraulic & coolant circuit delivery
+M012,P146,3,90,Primary,Proportional flow & over-pressure safety regulation
+M012,P026,4,120,Auxiliary,Heavy load ram & journal load distribution
+M012,P097,1,365,Primary,"Closed-loop position, thermal & vibration feedback"
+M012,P137,4,180,Primary,Proportional flow & over-pressure safety regulation
+M012,P094,2,120,Primary,"Closed-loop position, thermal & vibration feedback"
+M012,P021,1,180,Auxiliary,Heavy load ram & journal load distribution
+M013,P052,4,60,Primary,High-pressure fluid containment & cylinder wiping
+M013,P119,1,90,Secondary,Pressurized hydraulic & coolant circuit delivery
+M013,P144,3,60,Primary,Proportional flow & over-pressure safety regulation
+M013,P016,2,90,Secondary,Heavy load ram & journal load distribution
+M013,P093,1,270,Secondary,"Closed-loop position, thermal & vibration feedback"
+M013,P090,2,180,Secondary,"Closed-loop position, thermal & vibration feedback"
+M013,P015,3,45,Primary,Heavy load ram & journal load distribution
+M013,P021,1,365,Auxiliary,Heavy load ram & journal load distribution
+M014,P050,3,45,Secondary,High-pressure fluid containment & cylinder wiping
+M014,P120,3,90,Secondary,Pressurized hydraulic & coolant circuit delivery
+M014,P141,2,270,Primary,Proportional flow & over-pressure safety regulation
+M014,P016,2,270,Secondary,Heavy load ram & journal load distribution
+M014,P093,3,270,Secondary,"Closed-loop position, thermal & vibration feedback"
+M014,P122,1,60,Secondary,Pressurized hydraulic & coolant circuit delivery
+M014,P147,4,180,Primary,Proportional flow & over-pressure safety regulation
+M014,P045,2,120,Primary,High-pressure fluid containment & cylinder wiping
+M015,P054,2,270,Secondary,High-pressure fluid containment & cylinder wiping
+M015,P114,4,45,Secondary,Pressurized hydraulic & coolant circuit delivery
+M015,P145,1,365,Primary,Proportional flow & over-pressure safety regulation
+M015,P022,3,365,Secondary,Heavy load ram & journal load distribution
+M015,P093,2,365,Secondary,"Closed-loop position, thermal & vibration feedback"
+M015,P028,1,270,Secondary,Heavy load ram & journal load distribution
+M015,P049,3,120,Primary,High-pressure fluid containment & cylinder wiping
+M015,P085,1,180,Secondary,"Closed-loop position, thermal & vibration feedback"
+M016,P036,6,270,Secondary,Line transfer & indexed carrier transport
+M016,P099,2,365,Auxiliary,Precision torque multiplication & backlash control
+M016,P059,3,90,Secondary,Primary electro-mechanical axis & drive actuation
+M016,P187,3,90,Auxiliary,Synchronous pulley & auxiliary fan power transmission
+M016,P023,2,180,Primary,Heavy load ram & journal load distribution
+M016,P021,2,90,Auxiliary,Heavy load ram & journal load distribution
+M016,P028,4,180,Secondary,Heavy load ram & journal load distribution
+M016,P107,3,60,Primary,Precision torque multiplication & backlash control
+M017,P034,11,45,Secondary,Line transfer & indexed carrier transport
+M017,P103,4,90,Primary,Precision torque multiplication & backlash control
+M017,P064,4,270,Secondary,Primary electro-mechanical axis & drive actuation
+M017,P183,3,90,Secondary,Synchronous pulley & auxiliary fan power transmission
+M017,P026,4,180,Auxiliary,Heavy load ram & journal load distribution
+M017,P107,3,120,Primary,Precision torque multiplication & backlash control
+M017,P108,2,60,Secondary,Precision torque multiplication & backlash control
+M017,P069,4,120,Secondary,Primary electro-mechanical axis & drive actuation
+M018,P035,6,60,Secondary,Line transfer & indexed carrier transport
+M018,P109,4,270,Secondary,Precision torque multiplication & backlash control
+M018,P058,3,45,Secondary,Primary electro-mechanical axis & drive actuation
+M018,P184,3,270,Auxiliary,Synchronous pulley & auxiliary fan power transmission
+M018,P019,3,120,Primary,Heavy load ram & journal load distribution
+M018,P066,4,45,Secondary,Primary electro-mechanical axis & drive actuation
+M018,P062,4,365,Secondary,Primary electro-mechanical axis & drive actuation
+M018,P187,4,120,Auxiliary,Synchronous pulley & auxiliary fan power transmission
+M019,P034,5,120,Secondary,Line transfer & indexed carrier transport
+M019,P107,1,45,Primary,Precision torque multiplication & backlash control
+M019,P061,4,90,Primary,Primary electro-mechanical axis & drive actuation
+M019,P177,2,120,Secondary,Synchronous pulley & auxiliary fan power transmission
+M019,P015,1,365,Primary,Heavy load ram & journal load distribution
+M019,P057,3,120,Secondary,Primary electro-mechanical axis & drive actuation
+M019,P099,1,60,Auxiliary,Precision torque multiplication & backlash control
+M019,P033,10,45,Secondary,Line transfer & indexed carrier transport
+M020,P033,4,45,Secondary,Line transfer & indexed carrier transport
+M020,P105,1,270,Primary,Precision torque multiplication & backlash control
+M020,P070,2,45,Secondary,Primary electro-mechanical axis & drive actuation
+M020,P188,4,120,Primary,Synchronous pulley & auxiliary fan power transmission
+M020,P025,4,60,Secondary,Heavy load ram & journal load distribution
+M020,P022,3,60,Secondary,Heavy load ram & journal load distribution
+M020,P098,1,60,Primary,Precision torque multiplication & backlash control
+M020,P057,4,60,Secondary,Primary electro-mechanical axis & drive actuation
+M021,P159,2,365,Primary,Precision spray atomization & shield gas delivery
+M021,P137,1,120,Primary,Proportional flow & over-pressure safety regulation
+M021,P067,3,90,Primary,Primary electro-mechanical axis & drive actuation
+M021,P044,2,60,Secondary,High-pressure fluid containment & cylinder wiping
+M021,P135,3,90,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M021,P151,1,120,Secondary,Precision spray atomization & shield gas delivery
+M021,P069,1,60,Secondary,Primary electro-mechanical axis & drive actuation
+M021,P062,2,60,Secondary,Primary electro-mechanical axis & drive actuation
+M022,P162,2,120,Primary,Precision spray atomization & shield gas delivery
+M022,P143,2,45,Primary,Proportional flow & over-pressure safety regulation
+M022,P061,3,90,Primary,Primary electro-mechanical axis & drive actuation
+M022,P051,1,365,Primary,High-pressure fluid containment & cylinder wiping
+M022,P132,1,45,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M022,P059,3,45,Secondary,Primary electro-mechanical axis & drive actuation
+M022,P052,4,60,Primary,High-pressure fluid containment & cylinder wiping
+M022,P045,2,120,Primary,High-pressure fluid containment & cylinder wiping
+M023,P158,4,180,Primary,Precision spray atomization & shield gas delivery
+M023,P139,2,120,Secondary,Proportional flow & over-pressure safety regulation
+M023,P066,1,180,Secondary,Primary electro-mechanical axis & drive actuation
+M023,P053,3,180,Primary,High-pressure fluid containment & cylinder wiping
+M023,P130,1,60,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M023,P156,1,45,Primary,Precision spray atomization & shield gas delivery
+M023,P049,3,270,Primary,High-pressure fluid containment & cylinder wiping
+M023,P153,2,270,Secondary,Precision spray atomization & shield gas delivery
+M024,P150,4,180,Primary,Precision spray atomization & shield gas delivery
+M024,P140,2,270,Primary,Proportional flow & over-pressure safety regulation
+M024,P062,1,270,Secondary,Primary electro-mechanical axis & drive actuation
+M024,P056,3,120,Secondary,High-pressure fluid containment & cylinder wiping
+M024,P127,4,270,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M024,P132,1,365,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M024,P137,2,60,Primary,Proportional flow & over-pressure safety regulation
+M024,P157,4,120,Secondary,Precision spray atomization & shield gas delivery
+M025,P156,4,120,Primary,Precision spray atomization & shield gas delivery
+M025,P145,3,60,Primary,Proportional flow & over-pressure safety regulation
+M025,P064,1,45,Secondary,Primary electro-mechanical axis & drive actuation
+M025,P046,1,120,Secondary,High-pressure fluid containment & cylinder wiping
+M025,P131,1,45,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M025,P055,4,120,Secondary,High-pressure fluid containment & cylinder wiping
+M025,P124,4,365,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M025,P140,3,365,Primary,Proportional flow & over-pressure safety regulation
+M026,P169,4,180,Secondary,Closed-loop VFD & servo amplifier power stage
+M026,P085,2,270,Secondary,"Closed-loop position, thermal & vibration feedback"
+M026,P193,3,270,Primary,Fixture clamping & linear actuator stroke
+M026,P006,3,270,Secondary,High-speed spindle & shaft radial support
+M026,P107,2,90,Primary,Precision torque multiplication & backlash control
+M026,P007,2,90,Secondary,High-speed spindle & shaft radial support
+M026,P001,3,60,Primary,High-speed spindle & shaft radial support
+M026,P174,1,365,Secondary,Closed-loop VFD & servo amplifier power stage
+M027,P173,4,180,Primary,Closed-loop VFD & servo amplifier power stage
+M027,P094,4,45,Primary,"Closed-loop position, thermal & vibration feedback"
+M027,P191,4,270,Secondary,Fixture clamping & linear actuator stroke
+M027,P005,3,270,Auxiliary,High-speed spindle & shaft radial support
+M027,P108,1,45,Secondary,Precision torque multiplication & backlash control
+M027,P087,1,120,Secondary,"Closed-loop position, thermal & vibration feedback"
+M027,P171,2,90,Secondary,Closed-loop VFD & servo amplifier power stage
+M027,P170,1,180,Primary,Closed-loop VFD & servo amplifier power stage
+M028,P169,3,45,Secondary,Closed-loop VFD & servo amplifier power stage
+M028,P092,2,45,Auxiliary,"Closed-loop position, thermal & vibration feedback"
+M028,P191,3,45,Secondary,Fixture clamping & linear actuator stroke
+M028,P005,4,365,Auxiliary,High-speed spindle & shaft radial support
+M028,P105,3,90,Primary,Precision torque multiplication & backlash control
+M028,P194,1,365,Primary,Fixture clamping & linear actuator stroke
+M028,P173,3,60,Primary,Closed-loop VFD & servo amplifier power stage
+M028,P006,2,270,Secondary,High-speed spindle & shaft radial support
+M029,P164,1,90,Primary,Closed-loop VFD & servo amplifier power stage
+M029,P091,3,90,Auxiliary,"Closed-loop position, thermal & vibration feedback"
+M029,P198,3,180,Secondary,Fixture clamping & linear actuator stroke
+M029,P002,3,45,Primary,High-speed spindle & shaft radial support
+M029,P110,3,365,Secondary,Precision torque multiplication & backlash control
+M029,P195,2,60,Primary,Fixture clamping & linear actuator stroke
+M029,P196,3,45,Secondary,Fixture clamping & linear actuator stroke
+M029,P101,1,270,Primary,Precision torque multiplication & backlash control
+M030,P164,4,60,Primary,Closed-loop VFD & servo amplifier power stage
+M030,P094,2,180,Primary,"Closed-loop position, thermal & vibration feedback"
+M030,P190,4,120,Auxiliary,Fixture clamping & linear actuator stroke
+M030,P006,3,120,Secondary,High-speed spindle & shaft radial support
+M030,P102,3,45,Primary,Precision torque multiplication & backlash control
+M030,P167,1,90,Primary,Closed-loop VFD & servo amplifier power stage
+M030,P199,2,120,Secondary,Fixture clamping & linear actuator stroke
+M030,P198,2,365,Secondary,Fixture clamping & linear actuator stroke
+M031,P187,4,90,Auxiliary,Synchronous pulley & auxiliary fan power transmission
+M031,P146,1,45,Primary,Proportional flow & over-pressure safety regulation
+M031,P128,4,365,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M031,P070,2,60,Secondary,Primary electro-mechanical axis & drive actuation
+M031,P021,1,180,Auxiliary,Heavy load ram & journal load distribution
+M031,P139,3,45,Secondary,Proportional flow & over-pressure safety regulation
+M031,P141,4,270,Primary,Proportional flow & over-pressure safety regulation
+M031,P188,1,120,Primary,Synchronous pulley & auxiliary fan power transmission
+M032,P186,1,120,Primary,Synchronous pulley & auxiliary fan power transmission
+M032,P146,4,365,Primary,Proportional flow & over-pressure safety regulation
+M032,P126,2,180,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M032,P060,1,180,Secondary,Primary electro-mechanical axis & drive actuation
+M032,P024,4,45,Primary,Heavy load ram & journal load distribution
+M032,P068,1,270,Primary,Primary electro-mechanical axis & drive actuation
+M032,P026,2,270,Auxiliary,Heavy load ram & journal load distribution
+M032,P133,2,180,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M033,P184,4,90,Auxiliary,Synchronous pulley & auxiliary fan power transmission
+M033,P138,1,90,Primary,Proportional flow & over-pressure safety regulation
+M033,P125,1,365,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M033,P062,4,90,Secondary,Primary electro-mechanical axis & drive actuation
+M033,P025,3,120,Secondary,Heavy load ram & journal load distribution
+M033,P129,2,365,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M033,P018,3,60,Auxiliary,Heavy load ram & journal load distribution
+M033,P177,1,270,Secondary,Synchronous pulley & auxiliary fan power transmission
+M034,P186,4,45,Primary,Synchronous pulley & auxiliary fan power transmission
+M034,P148,1,270,Primary,Proportional flow & over-pressure safety regulation
+M034,P133,3,90,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M034,P059,2,120,Secondary,Primary electro-mechanical axis & drive actuation
+M034,P022,1,365,Secondary,Heavy load ram & journal load distribution
+M034,P019,3,45,Primary,Heavy load ram & journal load distribution
+M034,P146,2,365,Primary,Proportional flow & over-pressure safety regulation
+M034,P024,4,60,Primary,Heavy load ram & journal load distribution
+M035,P181,1,270,Auxiliary,Synchronous pulley & auxiliary fan power transmission
+M035,P145,2,90,Primary,Proportional flow & over-pressure safety regulation
+M035,P133,4,365,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M035,P066,2,90,Secondary,Primary electro-mechanical axis & drive actuation
+M035,P027,3,365,Auxiliary,Heavy load ram & journal load distribution
+M035,P060,1,365,Secondary,Primary electro-mechanical axis & drive actuation
+M035,P148,4,60,Primary,Proportional flow & over-pressure safety regulation
+M035,P125,4,365,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M036,P122,4,90,Secondary,Pressurized hydraulic & coolant circuit delivery
+M036,P047,3,180,Auxiliary,High-pressure fluid containment & cylinder wiping
+M036,P145,1,60,Primary,Proportional flow & over-pressure safety regulation
+M036,P165,1,45,Secondary,Closed-loop VFD & servo amplifier power stage
+M036,P124,2,45,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M036,P055,3,180,Secondary,High-pressure fluid containment & cylinder wiping
+M036,P149,1,270,Secondary,Proportional flow & over-pressure safety regulation
+M036,P053,4,45,Primary,High-pressure fluid containment & cylinder wiping
+M037,P120,2,270,Secondary,Pressurized hydraulic & coolant circuit delivery
+M037,P047,3,60,Auxiliary,High-pressure fluid containment & cylinder wiping
+M037,P138,4,365,Primary,Proportional flow & over-pressure safety regulation
+M037,P166,4,90,Secondary,Closed-loop VFD & servo amplifier power stage
+M037,P133,2,180,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M037,P124,4,270,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M037,P118,3,270,Auxiliary,Pressurized hydraulic & coolant circuit delivery
+M037,P174,3,270,Secondary,Closed-loop VFD & servo amplifier power stage
+M038,P122,2,180,Secondary,Pressurized hydraulic & coolant circuit delivery
+M038,P049,1,90,Primary,High-pressure fluid containment & cylinder wiping
+M038,P142,3,120,Primary,Proportional flow & over-pressure safety regulation
+M038,P169,2,60,Secondary,Closed-loop VFD & servo amplifier power stage
+M038,P129,4,270,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M038,P125,1,180,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M038,P054,1,45,Secondary,High-pressure fluid containment & cylinder wiping
+M038,P136,4,90,Primary,Drive cabinet & thermal oxidizer heat dissipation
+M039,P121,3,365,Primary,Pressurized hydraulic & coolant circuit delivery
+M039,P053,2,90,Primary,High-pressure fluid containment & cylinder wiping
+M039,P149,1,90,Secondary,Proportional flow & over-pressure safety regulation
+M039,P169,2,45,Secondary,Closed-loop VFD & servo amplifier power stage
+M039,P134,3,60,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M039,P142,1,45,Primary,Proportional flow & over-pressure safety regulation
+M039,P165,1,45,Secondary,Closed-loop VFD & servo amplifier power stage
+M039,P166,2,270,Secondary,Closed-loop VFD & servo amplifier power stage
+M040,P111,2,120,Secondary,Pressurized hydraulic & coolant circuit delivery
+M040,P046,2,270,Secondary,High-pressure fluid containment & cylinder wiping
+M040,P138,4,365,Primary,Proportional flow & over-pressure safety regulation
+M040,P173,3,270,Primary,Closed-loop VFD & servo amplifier power stage
+M040,P133,4,365,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M040,P116,2,180,Primary,Pressurized hydraulic & coolant circuit delivery
+M040,P139,3,60,Secondary,Proportional flow & over-pressure safety regulation
+M040,P048,4,180,Primary,High-pressure fluid containment & cylinder wiping
+M041,P162,1,180,Primary,Precision spray atomization & shield gas delivery
+M041,P096,2,120,Secondary,"Closed-loop position, thermal & vibration feedback"
+M041,P136,3,120,Primary,Drive cabinet & thermal oxidizer heat dissipation
+M041,P168,3,365,Primary,Closed-loop VFD & servo amplifier power stage
+M041,P181,3,270,Auxiliary,Synchronous pulley & auxiliary fan power transmission
+M041,P175,4,120,Secondary,Closed-loop VFD & servo amplifier power stage
+M041,P135,1,365,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M041,P130,3,180,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M042,P155,1,90,Primary,Precision spray atomization & shield gas delivery
+M042,P087,2,90,Secondary,"Closed-loop position, thermal & vibration feedback"
+M042,P124,3,180,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M042,P175,1,120,Secondary,Closed-loop VFD & servo amplifier power stage
+M042,P185,1,365,Auxiliary,Synchronous pulley & auxiliary fan power transmission
+M042,P181,2,270,Auxiliary,Synchronous pulley & auxiliary fan power transmission
+M042,P153,3,60,Secondary,Precision spray atomization & shield gas delivery
+M042,P164,1,60,Primary,Closed-loop VFD & servo amplifier power stage
+M043,P162,1,180,Primary,Precision spray atomization & shield gas delivery
+M043,P093,2,60,Secondary,"Closed-loop position, thermal & vibration feedback"
+M043,P133,1,270,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M043,P168,2,60,Primary,Closed-loop VFD & servo amplifier power stage
+M043,P178,4,270,Auxiliary,Synchronous pulley & auxiliary fan power transmission
+M043,P177,2,270,Secondary,Synchronous pulley & auxiliary fan power transmission
+M043,P128,2,180,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M043,P126,1,365,Secondary,Drive cabinet & thermal oxidizer heat dissipation
+M044,P156,2,60,Primary,Precision spray atomization & shield gas delivery
+M044,P087,2,60,Secondary,"Closed-loop position, thermal & vibration feedback"
+M044,P127,3,180,Auxiliary,Drive cabinet & thermal oxidizer heat dissipation
+M044,P168,2,45,Primary,Closed-loop VFD & servo amplifier power stage
+M044,P181,4,60,Auxiliary,Synchronous pulley & auxiliary fan power transmission
+M044,P165,1,45,Secondary,Closed-loop VFD & servo amplifier power stage
+M044,P155,2,45,Primary,Precision spray atomization & shield gas delivery
+M044,P178,1,45,Auxiliary,Synchronous pulley & auxiliary fan power transmission
+M045,P156,1,45,Primary,Precision spray atomization & shield gas delivery
+M045,P094,3,45,Primary,"Closed-loop position, thermal & vibration feedback"
+M045,P136,4,365,Primary,Drive cabinet & thermal oxidizer heat dissipation
+M045,P172,1,365,Auxiliary,Closed-loop VFD & servo amplifier power stage
+M045,P188,2,120,Primary,Synchronous pulley & auxiliary fan power transmission
+M045,P180,4,120,Primary,Synchronous pulley & auxiliary fan power transmission
+M045,P178,4,120,Auxiliary,Synchronous pulley & auxiliary fan power transmission
+M045,P162,3,90,Primary,Precision spray atomization & shield gas delivery
+M046,P117,1,90,Secondary,Pressurized hydraulic & coolant circuit delivery
+M046,P056,2,365,Secondary,High-pressure fluid containment & cylinder wiping
+M046,P062,1,120,Secondary,Primary electro-mechanical axis & drive actuation
+M046,P005,3,365,Auxiliary,High-speed spindle & shaft radial support
+M046,P144,1,365,Primary,Proportional flow & over-pressure safety regulation
+M046,P006,2,90,Secondary,High-speed spindle & shaft radial support
+M046,P066,1,60,Secondary,Primary electro-mechanical axis & drive actuation
+M046,P138,2,270,Primary,Proportional flow & over-pressure safety regulation
+M047,P121,3,365,Primary,Pressurized hydraulic & coolant circuit delivery
+M047,P046,2,90,Secondary,High-pressure fluid containment & cylinder wiping
+M047,P057,4,60,Secondary,Primary electro-mechanical axis & drive actuation
+M047,P002,4,45,Primary,High-speed spindle & shaft radial support
+M047,P140,1,45,Primary,Proportional flow & over-pressure safety regulation
+M047,P052,1,180,Primary,High-pressure fluid containment & cylinder wiping
+M047,P137,3,45,Primary,Proportional flow & over-pressure safety regulation
+M047,P139,4,90,Secondary,Proportional flow & over-pressure safety regulation
+M048,P117,3,60,Secondary,Pressurized hydraulic & coolant circuit delivery
+M048,P043,3,90,Secondary,High-pressure fluid containment & cylinder wiping
+M048,P069,3,90,Secondary,Primary electro-mechanical axis & drive actuation
+M048,P005,2,60,Auxiliary,High-speed spindle & shaft radial support
+M048,P137,2,45,Primary,Proportional flow & over-pressure safety regulation
+M048,P144,4,45,Primary,Proportional flow & over-pressure safety regulation
+M048,P059,2,45,Secondary,Primary electro-mechanical axis & drive actuation
+M048,P145,1,270,Primary,Proportional flow & over-pressure safety regulation
+M049,P122,4,45,Secondary,Pressurized hydraulic & coolant circuit delivery
+M049,P052,3,60,Primary,High-pressure fluid containment & cylinder wiping
+M049,P057,1,365,Secondary,Primary electro-mechanical axis & drive actuation
+M049,P014,1,120,Primary,High-speed spindle & shaft radial support
+M049,P145,3,180,Primary,Proportional flow & over-pressure safety regulation
+M049,P120,1,180,Secondary,Pressurized hydraulic & coolant circuit delivery
+M049,P115,1,90,Primary,Pressurized hydraulic & coolant circuit delivery
+M049,P056,2,365,Secondary,High-pressure fluid containment & cylinder wiping
+M050,P122,3,365,Secondary,Pressurized hydraulic & coolant circuit delivery
+M050,P046,2,60,Secondary,High-pressure fluid containment & cylinder wiping
+M050,P067,1,120,Primary,Primary electro-mechanical axis & drive actuation
+M050,P010,1,270,Primary,High-speed spindle & shaft radial support
+M050,P137,1,45,Primary,Proportional flow & over-pressure safety regulation
+M050,P008,1,270,Secondary,High-speed spindle & shaft radial support
+M050,P114,2,180,Secondary,Pressurized hydraulic & coolant circuit delivery
+M050,P054,1,270,Secondary,High-pressure fluid containment & cylinder wiping
+M049,P011,3,60,Primary,High-speed spindle & shaft radial support
+M046,P013,3,120,Secondary,High-speed spindle & shaft radial support
+M012,P017,1,120,Secondary,Heavy load ram & journal load distribution
+M015,P020,2,60,Secondary,Heavy load ram & journal load distribution
+M017,P029,1,180,Secondary,Line transfer & indexed carrier transport
+M020,P030,1,180,Secondary,Line transfer & indexed carrier transport
+M019,P031,1,90,Secondary,Line transfer & indexed carrier transport
+M017,P032,3,180,Secondary,Line transfer & indexed carrier transport
+M016,P037,3,180,Secondary,Line transfer & indexed carrier transport
+M018,P038,3,180,Secondary,Line transfer & indexed carrier transport
+M016,P039,1,120,Primary,Line transfer & indexed carrier transport
+M018,P040,3,60,Secondary,Line transfer & indexed carrier transport
+M018,P041,2,120,Secondary,Line transfer & indexed carrier transport
+M020,P042,1,120,Secondary,Line transfer & indexed carrier transport
+M019,P063,1,120,Primary,Primary electro-mechanical axis & drive actuation
+M033,P065,2,90,Primary,Primary electro-mechanical axis & drive actuation
+M008,P073,1,60,Secondary,High-current BIW resistance & arc fusion contact
+M006,P074,1,60,Primary,High-current BIW resistance & arc fusion contact
+M009,P076,3,180,Secondary,High-current BIW resistance & arc fusion contact
+M009,P077,3,60,Secondary,High-current BIW resistance & arc fusion contact
+M007,P079,3,90,Secondary,High-current BIW resistance & arc fusion contact
+M010,P081,1,90,Secondary,High-current BIW resistance & arc fusion contact
+M010,P084,3,120,Primary,High-current BIW resistance & arc fusion contact
+M005,P088,2,120,Secondary,"Closed-loop position, thermal & vibration feedback"
+M010,P100,1,120,Primary,Precision torque multiplication & backlash control
+M017,P104,2,180,Primary,Precision torque multiplication & backlash control
+M012,P112,2,60,Primary,Pressurized hydraulic & coolant circuit delivery
+M013,P123,1,90,Secondary,Pressurized hydraulic & coolant circuit delivery
+M024,P152,2,60,Secondary,Precision spray atomization & shield gas delivery
+M043,P160,3,60,Primary,Precision spray atomization & shield gas delivery
+M021,P161,1,60,Primary,Precision spray atomization & shield gas delivery
+M045,P163,2,180,Primary,Closed-loop VFD & servo amplifier power stage
+M041,P176,3,180,Secondary,Synchronous pulley & auxiliary fan power transmission
+M016,P179,3,60,Secondary,Synchronous pulley & auxiliary fan power transmission
+M020,P182,1,60,Secondary,Synchronous pulley & auxiliary fan power transmission
+M006,P200,2,120,Secondary,Fixture clamping & linear actuator stroke
