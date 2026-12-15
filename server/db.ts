@@ -16,6 +16,11 @@ function ensureColumn(table: string, column: string, definition: string): void {
 }
 
 export function initSchema(): void {
+  ensureColumn('maintenance_logs', 'activity_group', "VARCHAR(48) NOT NULL DEFAULT 'Mechanical'");
+ensureColumn('maintenance_logs', 'duration_hours', 'REAL NOT NULL DEFAULT 2.0');
+ensureColumn('maintenance_logs', 'parts_used', "TEXT NOT NULL DEFAULT ''");
+ensureColumn('maintenance_logs', 'cost', 'REAL NOT NULL DEFAULT 0.0');
+ensureColumn('maintenance_logs', 'notes', "TEXT NOT NULL DEFAULT ''");
   db.exec(`
     CREATE TABLE IF NOT EXISTS plant_metadata (
       meta_key VARCHAR(64) PRIMARY KEY,
