@@ -256,18 +256,30 @@ export function initSchema(): void {
     CREATE INDEX IF NOT EXISTS idx_notes_machine ON maintenance_notes(machine_id);
   `);
 
-  ensureColumn('suppliers', 'supplier_rating', 'REAL NOT NULL DEFAULT 4.2');
-  ensureColumn('machines', 'manufacturer', "VARCHAR(80) NOT NULL DEFAULT 'OEM'");
-  ensureColumn('machines', 'location', "VARCHAR(120) NOT NULL DEFAULT 'Main Plant'");
-  ensureColumn('machines', 'rated_capacity', "VARCHAR(80) NOT NULL DEFAULT 'Standard'");
-  ensureColumn('machines', 'installation_date', "VARCHAR(20) NOT NULL DEFAULT '2021-01-01'");
-  ensureColumn('spare_parts', 'minimum_stock', 'INTEGER NOT NULL DEFAULT 5');
-  ensureColumn('spare_parts', 'shelf_life_days', 'INTEGER NOT NULL DEFAULT 1095');
-  ensureColumn('spare_parts', 'storage_conditions', "VARCHAR(120) NOT NULL DEFAULT 'Dry Ambient Shelf'");
-  ensureColumn('spare_parts', 'alternative_available', "VARCHAR(10) NOT NULL DEFAULT 'Yes'");
-  ensureColumn('spare_parts', 'unit_of_measure', "VARCHAR(24) NOT NULL DEFAULT 'Units'");
-  ensureColumn('part_consumption_history', 'demand_pattern', "VARCHAR(24) DEFAULT 'Continuous'");
-  ensureColumn('work_orders', 'maintenance_cost', 'REAL NOT NULL DEFAULT 0.0');
-  ensureColumn('work_orders', 'downtime_hours', 'REAL NOT NULL DEFAULT 0.0');
-  ensureColumn('spare_parts', 'supplier_id', "VARCHAR(32) DEFAULT 'S001'");
+ 
+ensureColumn('suppliers', 'supplier_rating', 'REAL NOT NULL DEFAULT 4.2');
+
+ensureColumn('machines', 'manufacturer', "VARCHAR(80) NOT NULL DEFAULT 'OEM'");
+ensureColumn('machines', 'location', "VARCHAR(120) NOT NULL DEFAULT 'Main Plant'");
+ensureColumn('machines', 'rated_capacity', "VARCHAR(80) NOT NULL DEFAULT 'Standard'");
+ensureColumn('machines', 'installation_date', "VARCHAR(20) NOT NULL DEFAULT '2021-01-01'");
+
+// Spare parts migrations
+ensureColumn('spare_parts', 'supplier_id', "VARCHAR(32) DEFAULT 'S001'");
+ensureColumn('spare_parts', 'part_criticality', "VARCHAR(20) NOT NULL DEFAULT 'Essential'");
+ensureColumn('spare_parts', 'max_stock', 'INTEGER NOT NULL DEFAULT 50');
+ensureColumn('spare_parts', 'supplier_lead_time_days', 'INTEGER NOT NULL DEFAULT 7');
+ensureColumn('spare_parts', 'minimum_stock', 'INTEGER NOT NULL DEFAULT 5');
+ensureColumn('spare_parts', 'shelf_life_days', 'INTEGER NOT NULL DEFAULT 1095');
+ensureColumn('spare_parts', 'storage_conditions', "VARCHAR(120) NOT NULL DEFAULT 'Dry Ambient Shelf'");
+ensureColumn('spare_parts', 'alternative_available', "VARCHAR(10) NOT NULL DEFAULT 'Yes'");
+ensureColumn('spare_parts', 'unit_of_measure', "VARCHAR(24) NOT NULL DEFAULT 'Units'");
+ensureColumn('spare_parts', 'compatible_machines', "TEXT NOT NULL DEFAULT ''");
+
+// Other migrations
+ensureColumn('part_consumption_history', 'demand_pattern', "VARCHAR(24) DEFAULT 'Continuous'");
+ensureColumn('work_orders', 'maintenance_cost', 'REAL NOT NULL DEFAULT 0.0');
+ensureColumn('work_orders', 'downtime_hours', 'REAL NOT NULL DEFAULT 0.0');
+
+  
 }
