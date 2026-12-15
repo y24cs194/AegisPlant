@@ -269,4 +269,5 @@ export function initSchema(): void {
   ensureColumn('part_consumption_history', 'demand_pattern', "VARCHAR(24) DEFAULT 'Continuous'");
   ensureColumn('work_orders', 'maintenance_cost', 'REAL NOT NULL DEFAULT 0.0');
   ensureColumn('work_orders', 'downtime_hours', 'REAL NOT NULL DEFAULT 0.0');
+  ensureColumn('spare_parts', 'supplier_id', "VARCHAR(32) DEFAULT 'S001'");
 }
